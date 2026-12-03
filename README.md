@@ -335,6 +335,8 @@ Every entry is read and checked against its repository — license, last commit,
 
 - [CCF Paper Writer](https://github.com/mikubaka88/CCFA-Skills/tree/HEAD/ccf-paper-writer) - Plans, drafts, revises, and venue-adapts research paper text for CCF-ranked venues while preserving the user's own idea scope and evidence.
 
+- [claimcite](https://github.com/wasabihu/claimcite/tree/HEAD/skills/claimcite) - Verifies DOIs, PMIDs, arXiv IDs, retractions, BibTeX/LaTeX references, and verbatim quotes against official registries (doi.org, PubMed, Crossref, OpenAlex, PMC/Europe PMC) with zero runtime dependencies.
+
 - [Conference Poster Builder](https://github.com/K-Dense-AI/scientific-agent-skills/tree/HEAD/skills/pptx-posters) - Builds an editable conference poster from author-approved local content, checking physical dimensions, printer constraints, accessibility, asset provenance, and export readiness.
 
 - [DOCX Skill for Chinese Papers](https://github.com/gostyan/docx-skill-4-cn-paper/tree/HEAD/docx-editor-cn) - Creates and edits .docx files with Chinese academic formatting conventions such as three-line tables and block formulas.
