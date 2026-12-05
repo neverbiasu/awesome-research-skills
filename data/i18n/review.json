@@ -1,5 +1,6 @@
 {
  "ja": [
+  "claimcite",
   "dataset-codebook-generator",
   "dataset-version-manifest",
   "grounded-theory",
@@ -19,6 +20,7 @@
   "survey-weighting"
  ],
  "ko": [
+  "claimcite",
   "dataset-codebook-generator",
   "dataset-version-manifest",
   "grounded-theory",

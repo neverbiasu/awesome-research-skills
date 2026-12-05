@@ -1,5 +1,5 @@
 {
- "count": 155,
+ "count": 156,
  "generated_from": "data/skills.json",
  "entries": [
   {
@@ -3539,6 +3539,30 @@
    "path_last_commit": "2026-11-26",
    "stale": false,
    "checked_at": "2026-12-05",
+   "audit_level": "static",
+   "audit_verdict": null
+  },
+  {
+   "id": "claimcite",
+   "name": "claimcite",
+   "category": "writing_submission",
+   "repo": "wasabihu/claimcite",
+   "path": "skills/claimcite",
+   "url": "https://github.com/wasabihu/claimcite/tree/HEAD/skills/claimcite",
+   "description": "Verifies DOIs, PMIDs, arXiv IDs, retractions, BibTeX/LaTeX references, and verbatim quotes against official registries (doi.org, PubMed, Crossref, OpenAlex, PMC/Europe PMC) with zero runtime dependencies.",
+   "form": "skill",
+   "lang": "en",
+   "required_capabilities": "",
+   "license": null,
+   "license_scope": null,
+   "repo_license": null,
+   "license_conflict": null,
+   "capabilities": [],
+   "repo_stars": null,
+   "stars_scope": null,
+   "path_last_commit": null,
+   "stale": null,
+   "checked_at": null,
    "audit_level": "static",
    "audit_verdict": null
   },

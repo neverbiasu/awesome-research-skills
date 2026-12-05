@@ -20,6 +20,7 @@ ccf-figure	論文の研究タイプとメカニズムを分類し、固定テン
 ccf-literature-monitor	arXiv、OpenReview、会議のフィードを監視し、指定した研究アイデアと重なる論文を見つけて、「問題なし・要調査・要フォロー」の行動指針を示します。
 ccf-paper-reviewer	CCF または投稿先の基準に沿って、新規性、妥当性、エビデンス、文章の質、書式の遵守の観点から原稿を査読し、査読者とエリアチェアのパネルを模擬します。
 ccf-paper-writer	CCF ランクの会議・論文誌向けに論文の本文を計画、起草、改訂し、投稿先に合わせて調整します。ユーザー自身のアイデアの範囲とエビデンスは変えません。
+claimcite	DOI、PMID、arXiv ID、リトラクション、BibTeX/LaTeX 参照、逐語引用を公式レジストリ（doi.org、PubMed、Crossref、OpenAlex、PMC/Europe PMC）と照合して検証し、実行時に依存関係をゼロに保ちます。
 claude-scholar-research-ideation	5W1H のブレインストーミング、体系的な文献レビュー、多面的なギャップ分析、SMART な研究課題の定式化によって、研究プロジェクトの立ち上げを構造化します。
 cnki-skills	Chrome DevTools によるブラウザ自動操作で、中国の主要な学術データベース CNKI を検索し、メタデータを抽出します。
 creating-analysis-projects	R またはバイオインフォマティクスの解析プロジェクトを read/write/checkpoints 構成で立ち上げ、変更不可の入力、バージョン管理するコード、管理対象外の出力を分離します。

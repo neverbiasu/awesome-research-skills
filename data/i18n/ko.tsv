@@ -20,6 +20,7 @@ ccf-figure	논문의 연구 유형과 메커니즘을 분류하여, 고정된 �
 ccf-literature-monitor	arXiv, OpenReview, 학회 피드를 모니터링하여 주어진 연구 아이디어와 겹치는 논문을 찾고, '안심·조사 필요·후속 확인'의 실행 가능한 신호를 제공합니다.
 ccf-paper-reviewer	CCF 또는 투고 대상 학회의 기준에 따라 참신성, 타당성, 근거, 글의 품질, 형식 준수 측면에서 원고를 심사하며, 심사자와 영역 의장 패널을 모의합니다.
 ccf-paper-writer	CCF 등급 학회·학술지를 대상으로 논문 본문을 계획, 작성, 수정하고 투고처에 맞게 조정합니다. 사용자 자신의 아이디어 범위와 근거는 그대로 유지합니다.
+claimcite	DOI, PMID, arXiv ID, 재인용, BibTeX/LaTeX 참조, 원문 인용을 doi.org, PubMed, Crossref, OpenAlex, PMC/Europe PMC와 같은 공식 등록처와 대조하여 검증하며, 런타임 의존성이 없습니다.
 claude-scholar-research-ideation	5W1H 브레인스토밍, 체계적 문헌 검토, 다차원 공백 분석, SMART 연구 질문 정식화를 통해 연구 프로젝트의 시작 단계를 구조화합니다.
 cnki-skills	Chrome DevTools 브라우저 자동화를 통해 중국의 대표 학술 데이터베이스인 CNKI를 검색하고 메타데이터를 추출합니다.
 creating-analysis-projects	R 또는 생물정보학 분석 프로젝트를 read/write/checkpoints 구조로 구성하여, 변경 불가능한 입력, 버전 관리되는 코드, 관리 대상이 아닌 출력을 분리합니다.

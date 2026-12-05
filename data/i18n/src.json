@@ -21,6 +21,7 @@
  "ccf-literature-monitor": "Monitors arXiv, OpenReview, and conference feeds for papers overlapping with a given research idea, producing actionable relax/research/follow-up signals.",
  "ccf-paper-reviewer": "Reviews a manuscript against CCF/target-venue criteria across novelty, soundness, evidence, writing quality, and format compliance, simulating a reviewer/AC panel.",
  "ccf-paper-writer": "Plans, drafts, revises, and venue-adapts research paper text for CCF-ranked venues while preserving the user's own idea scope and evidence.",
+ "claimcite": "Verifies DOIs, PMIDs, arXiv IDs, retractions, BibTeX/LaTeX references, and verbatim quotes against official registries (doi.org, PubMed, Crossref, OpenAlex, PMC/Europe PMC) with zero runtime dependencies.",
  "claude-scholar-research-ideation": "Structures research project initiation through 5W1H brainstorming, systematic literature review, multi-dimensional gap analysis, and SMART research-question formulation.",
  "cnki-skills": "Searches and extracts metadata from CNKI, China's primary academic database, via Chrome DevTools browser automation.",
  "creating-analysis-projects": "Scaffolds an R or bioinformatics analysis project on a read/write/checkpoints layout that keeps immutable inputs, tracked code, and untracked outputs separate.",
