@@ -20,6 +20,7 @@ ccf-figure	根据论文的研究类型和机制选择合适的图结构（流程
 ccf-literature-monitor	监控 arXiv、OpenReview 和会议更新中与给定研究想法重叠的论文，给出可执行的放心/调研/跟进信号。
 ccf-paper-reviewer	按 CCF 或目标会议的标准，从新颖性、可靠性、证据、写作质量和格式合规几个方面审阅稿件，模拟审稿人与领域主席小组。
 ccf-paper-writer	为 CCF 评级的会议和期刊规划、起草、修改论文并适配投稿要求，同时保持用户自己的想法范围和证据不变。
+claimcite	零依赖核查 Markdown 与 LaTeX/BibTeX 中的 DOI、PMID、arXiv 编号、撤稿状态及引号原文（直连 doi.org、PubMed、Crossref、OpenAlex 与开放获取全文）。
 claude-scholar-research-ideation	通过 5W1H 头脑风暴、系统文献综述、多维度缺口分析和 SMART 研究问题表述，为研究项目的启动提供结构。
 cnki-skills	通过 Chrome DevTools 浏览器自动化检索中国知网（CNKI）并提取文献元数据。
 creating-analysis-projects	为 R 或生物信息学分析项目搭建 read/write/checkpoints 目录结构，把不可变输入、受版本控制的代码和不入库的输出分开。
