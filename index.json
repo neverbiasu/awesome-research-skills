@@ -22,7 +22,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-05-15",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -42,11 +42,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 15031,
+   "repo_stars": 15069,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-02-19",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -75,11 +75,11 @@
      "evidence": "Through the Zotero MCP server, the research-ideation workflow automates literature management:"
     }
    ],
-   "repo_stars": 6150,
+   "repo_stars": 6159,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-05-13",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works_with_caveats"
   },
@@ -99,11 +99,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 15031,
+   "repo_stars": 15069,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-02-19",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -132,11 +132,11 @@
      "evidence": "http://export.arxiv.org/api/query?id_list=2609.00065) before writing the reference and take"
     }
    ],
-   "repo_stars": 59657,
+   "repo_stars": 59806,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-10-01",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works"
   },
@@ -160,7 +160,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-08-13",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works_with_caveats"
   },
@@ -184,7 +184,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-08-08",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works_with_caveats"
   },
@@ -204,11 +204,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 381,
+   "repo_stars": 380,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-04-05",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -237,11 +237,11 @@
      "evidence": "http://export.arxiv.org/api/query?id_list=2609.00065) before writing the reference and take"
     }
    ],
-   "repo_stars": 59657,
+   "repo_stars": 59806,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-10-01",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works"
   },
@@ -261,11 +261,11 @@
    "repo_license": "unverified",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 1209,
+   "repo_stars": 1210,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-02-27",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -285,11 +285,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 4619,
+   "repo_stars": 4658,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-26",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -318,11 +318,11 @@
      "evidence": "Use `mcp__chrome-devtools__navigate_page` \u2192 `https://kns.cnki.net/kns8s/search`"
     }
    ],
-   "repo_stars": 1132,
+   "repo_stars": 1131,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-02-28",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -346,7 +346,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-08-09",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works"
   },
@@ -366,11 +366,11 @@
    "repo_license": "Apache-2.0",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 1392,
+   "repo_stars": 1396,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-10-29",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -390,11 +390,11 @@
    "repo_license": "Apache-2.0",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 1392,
+   "repo_stars": 1396,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-10-12",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -427,7 +427,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-02-19",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -456,11 +456,11 @@
      "evidence": "Use `mcp__chrome-devtools__navigate_page`:"
     }
    ],
-   "repo_stars": 556,
+   "repo_stars": 555,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-03-04",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -501,7 +501,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-05-07",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -534,7 +534,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-09-24",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -554,11 +554,11 @@
    "repo_license": "Apache-2.0",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 56235,
+   "repo_stars": 56411,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-26",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -578,11 +578,11 @@
    "repo_license": "Apache-2.0",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 56235,
+   "repo_stars": 56411,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-07",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -602,11 +602,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 7807,
+   "repo_stars": 7808,
    "stars_scope": "whole_repo_is_skill",
    "path_last_commit": "2026-09-10",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -626,11 +626,11 @@
    "repo_license": "unverified",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 1604,
+   "repo_stars": 1606,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-05-21",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -650,11 +650,11 @@
    "repo_license": "unverified",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 1293,
+   "repo_stars": 1307,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-12-03",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -683,11 +683,11 @@
      "evidence": "1. \u5df2\u8bbe\u7f6e `QINYAN_API_KEY` \u73af\u5883\u53d8\u91cf\uff08\u524d\u5f80 https://platform.qinyanai.com/ \u7533\u8bf7\uff09"
     }
    ],
-   "repo_stars": 1091,
+   "repo_stars": 1096,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-03-13",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -720,7 +720,7 @@
    "stars_scope": "whole_repo_is_skill",
    "path_last_commit": "2026-03-28",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -742,9 +742,9 @@
    "capabilities": [],
    "repo_stars": 7,
    "stars_scope": "monorepo_subpath_not_attributable",
-   "path_last_commit": "2026-11-21",
+   "path_last_commit": "2026-12-07",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works_with_caveats"
   },
@@ -777,7 +777,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-02-15",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -810,7 +810,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-06-15",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -834,7 +834,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-05",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -863,11 +863,11 @@
      "evidence": "http://export.arxiv.org/api/query?id_list=2609.00065) before writing the reference and take"
     }
    ],
-   "repo_stars": 59657,
+   "repo_stars": 59806,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-10-01",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -891,7 +891,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-21",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -915,7 +915,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-21",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -935,11 +935,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 418,
+   "repo_stars": 419,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-22",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -959,11 +959,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 1763,
+   "repo_stars": 1766,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-09-27",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -992,11 +992,11 @@
      "evidence": "argument-hint: \"[--style osf|aspredicted|aea-rct] [--input <spec-or-description>] [--no-verify]\""
     }
    ],
-   "repo_stars": 1763,
+   "repo_stars": 1766,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-09-27",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works_with_caveats"
   },
@@ -1020,7 +1020,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-08-12",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works"
   },
@@ -1044,7 +1044,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-05",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -1068,7 +1068,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-26",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works_with_caveats"
   },
@@ -1088,11 +1088,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 20462,
+   "repo_stars": 20524,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-24",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works"
   },
@@ -1116,7 +1116,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-08",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works_with_caveats"
   },
@@ -1140,7 +1140,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-08-08",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works_with_caveats"
   },
@@ -1160,11 +1160,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 20462,
+   "repo_stars": 20524,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-10-06",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works"
   },
@@ -1188,7 +1188,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-08-08",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works_with_caveats"
   },
@@ -1212,7 +1212,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-10-29",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works"
   },
@@ -1232,11 +1232,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 418,
+   "repo_stars": 419,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-10-02",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works"
   },
@@ -1256,11 +1256,11 @@
    "repo_license": "unverified",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 1209,
+   "repo_stars": 1210,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-02-26",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -1280,11 +1280,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 418,
+   "repo_stars": 419,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-10-02",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works"
   },
@@ -1308,7 +1308,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-08-12",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works_with_caveats"
   },
@@ -1337,11 +1337,11 @@
      "evidence": "http://export.arxiv.org/api/query?id_list=2609.00065) before writing the reference and take"
     }
    ],
-   "repo_stars": 59657,
+   "repo_stars": 59806,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-10-01",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works_with_caveats"
   },
@@ -1361,11 +1361,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 498,
+   "repo_stars": 499,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-18",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -1394,11 +1394,11 @@
      "evidence": "http://export.arxiv.org/api/query?id_list=2609.00065) before writing the reference and take"
     }
    ],
-   "repo_stars": 59657,
+   "repo_stars": 59806,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-10-01",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works"
   },
@@ -1435,11 +1435,11 @@
      "evidence": "hf_jobs(\"uv\", {\"script\": training_script_content, \"flavor\": \"a10g-large\", \"timeout\": \"4h\", \"secrets\": {\"HF_TOKEN\": \"$HF_TOKEN\"}})"
     }
    ],
-   "repo_stars": 11475,
+   "repo_stars": 11482,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-26",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -1468,11 +1468,11 @@
      "evidence": "http://export.arxiv.org/api/query?id_list=2609.00065) before writing the reference and take"
     }
    ],
-   "repo_stars": 59657,
+   "repo_stars": 59806,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-10-01",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -1501,11 +1501,11 @@
      "evidence": "http://export.arxiv.org/api/query?id_list=2609.00065) before writing the reference and take"
     }
    ],
-   "repo_stars": 59657,
+   "repo_stars": 59806,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-10-01",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -1550,11 +1550,11 @@
      "evidence": "| `docker run` flags, NGC auth, mounts, env passthrough, local/remote Docker job preflight (daemon, GPU smoke) | [`tao-skill-bank:tao-run-on-docker`](../../plat"
     }
    ],
-   "repo_stars": 4348,
+   "repo_stars": 4375,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-10-16",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -1591,11 +1591,11 @@
      "evidence": "description: Pre-flight checklist for long-running ML training jobs and GitHub research tracker issue formatting, covering config diff, run naming, path verific"
     }
    ],
-   "repo_stars": 498,
+   "repo_stars": 499,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-18",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works_with_caveats"
   },
@@ -1632,11 +1632,11 @@
      "evidence": "- W&B credential: named environment variable `WANDB_API_KEY`."
     }
    ],
-   "repo_stars": 59657,
+   "repo_stars": 59806,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-10-01",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works"
   },
@@ -1665,11 +1665,11 @@
      "evidence": "http://export.arxiv.org/api/query?id_list=2609.00065) before writing the reference and take"
     }
    ],
-   "repo_stars": 59657,
+   "repo_stars": 59806,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-10-01",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -1706,11 +1706,11 @@
      "evidence": "hf auth login                                          # or set HF_TOKEN with write scope (for Hub push)"
     }
    ],
-   "repo_stars": 11475,
+   "repo_stars": 11482,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-26",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -1730,11 +1730,11 @@
    "repo_license": "Apache-2.0",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 11475,
+   "repo_stars": 11482,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-10-01",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -1758,7 +1758,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-03-19",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -1782,7 +1782,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-26",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works"
   },
@@ -1806,7 +1806,7 @@
    "stars_scope": "whole_repo_is_skill",
    "path_last_commit": "2026-06-15",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -1826,11 +1826,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 11133,
+   "repo_stars": 11169,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-12-05",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -1850,11 +1850,11 @@
    "repo_license": "unverified",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 14258,
+   "repo_stars": 14390,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-21",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -1883,11 +1883,11 @@
      "evidence": "Select the appropriate diagram type based on the use case. Use your built-in knowledge of Mermaid syntax, or fetch up-to-date docs via the context7 MCP server i"
     }
    ],
-   "repo_stars": 20462,
+   "repo_stars": 20524,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-24",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works_with_caveats"
   },
@@ -1911,7 +1911,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-07-04",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -1940,11 +1940,11 @@
      "evidence": "- OPENROUTER_API_KEY (recommended)"
     }
    ],
-   "repo_stars": 7727,
+   "repo_stars": 7735,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-10-18",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -1968,7 +1968,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-03-15",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -2005,11 +2005,11 @@
      "evidence": "primaryEnv: OPENROUTER_API_KEY"
     }
    ],
-   "repo_stars": 59657,
+   "repo_stars": 59806,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-10-01",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -2033,7 +2033,7 @@
    "stars_scope": "whole_repo_is_skill",
    "path_last_commit": "2026-04-24",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -2062,11 +2062,11 @@
      "evidence": "http://export.arxiv.org/api/query?id_list=2609.00065) before writing the reference and take"
     }
    ],
-   "repo_stars": 59657,
+   "repo_stars": 59806,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-10-01",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works_with_caveats"
   },
@@ -2086,11 +2086,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 4619,
+   "repo_stars": 4658,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-26",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works_with_caveats"
   },
@@ -2114,7 +2114,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-03",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works_with_caveats"
   },
@@ -2138,7 +2138,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-08-12",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works"
   },
@@ -2158,11 +2158,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 381,
+   "repo_stars": 380,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-04-05",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -2186,7 +2186,7 @@
    "stars_scope": "whole_repo_is_skill",
    "path_last_commit": "2026-06-29",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works_with_caveats"
   },
@@ -2215,11 +2215,11 @@
      "evidence": "suite (needs `ROBOFLOW_API_KEY`). This is the \"does it fine-tune well, not"
     }
    ],
-   "repo_stars": 1079,
+   "repo_stars": 1083,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-09-27",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -2243,7 +2243,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-12-05",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works"
   },
@@ -2263,11 +2263,11 @@
    "repo_license": "Apache-2.0",
    "license_conflict": true,
    "capabilities": [],
-   "repo_stars": 56235,
+   "repo_stars": 56411,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-08-03",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -2287,11 +2287,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 1554,
+   "repo_stars": 1552,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-09",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -2311,11 +2311,11 @@
    "repo_license": "unverified",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 824,
+   "repo_stars": 825,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-12-02",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -2344,11 +2344,11 @@
      "evidence": "1. `WANDB_API_KEY` env var set, or `wandb` imports or a `*.yaml` config with wandb keys in the project \u2192 **wandb**"
     }
    ],
-   "repo_stars": 498,
+   "repo_stars": 499,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-18",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -2368,11 +2368,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 498,
+   "repo_stars": 499,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-04-30",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works_with_caveats"
   },
@@ -2392,11 +2392,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 498,
+   "repo_stars": 499,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-10-30",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -2420,7 +2420,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-06-21",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works"
   },
@@ -2440,11 +2440,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 1763,
+   "repo_stars": 1766,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-07",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works_with_caveats"
   },
@@ -2477,7 +2477,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-27",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "unverifiable"
   },
@@ -2501,7 +2501,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-06-21",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works"
   },
@@ -2534,7 +2534,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-07-08",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works_with_caveats"
   },
@@ -2558,7 +2558,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-05-15",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -2582,7 +2582,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-01",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -2606,7 +2606,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-01",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -2630,7 +2630,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-01",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -2659,11 +2659,11 @@
      "evidence": "http://export.arxiv.org/api/query?id_list=2609.00065) before writing the reference and take"
     }
    ],
-   "repo_stars": 59657,
+   "repo_stars": 59806,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-10-01",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -2692,11 +2692,11 @@
      "evidence": "style_path = os.path.join(os.environ.get('CLAUDE_SKILL_DIR', '.'), 'references/style/figure_style.mplstyle')"
     }
    ],
-   "repo_stars": 418,
+   "repo_stars": 419,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-22",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -2716,11 +2716,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 418,
+   "repo_stars": 419,
    "stars_scope": "monorepo_subpath_not_attributable",
-   "path_last_commit": "2026-11-22",
+   "path_last_commit": "2026-12-06",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -2740,11 +2740,11 @@
    "repo_license": "unverified",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 1209,
+   "repo_stars": 1211,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-02-26",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -2785,7 +2785,7 @@
    "stars_scope": "whole_repo_is_skill",
    "path_last_commit": "2026-12-02",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works_with_caveats"
   },
@@ -2814,11 +2814,11 @@
      "evidence": "http://export.arxiv.org/api/query?id_list=2609.00065) before writing the reference and take"
     }
    ],
-   "repo_stars": 59657,
+   "repo_stars": 59806,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-10-01",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -2842,7 +2842,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-03",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -2883,7 +2883,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-19",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -2903,11 +2903,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 88,
+   "repo_stars": 91,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-12-03",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works"
   },
@@ -2931,7 +2931,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-07-31",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works"
   },
@@ -2955,7 +2955,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-06",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works_with_caveats"
   },
@@ -2979,7 +2979,7 @@
    "stars_scope": "whole_repo_is_skill",
    "path_last_commit": "2026-08-13",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works"
   },
@@ -3003,7 +3003,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-21",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -3044,7 +3044,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-08-25",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -3077,7 +3077,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-05-11",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works_with_caveats"
   },
@@ -3101,7 +3101,7 @@
    "stars_scope": "whole_repo_is_skill",
    "path_last_commit": "2026-08-24",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works"
   },
@@ -3125,7 +3125,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-08-19",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works"
   },
@@ -3154,11 +3154,11 @@
      "evidence": "os.environ[\"NDIF_API_KEY\"] = \"your_key\""
     }
    ],
-   "repo_stars": 15031,
+   "repo_stars": 15069,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2025-12-17",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -3178,11 +3178,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 15031,
+   "repo_stars": 15069,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2025-12-17",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -3198,15 +3198,15 @@
    "lang": "en",
    "required_capabilities": "",
    "license": "MIT",
-   "license_scope": "declared_in_skill_frontmatter",
+   "license_scope": "repo_fallback",
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 268543,
+   "repo_stars": 268877,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-08-08",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -3235,11 +3235,11 @@
      "evidence": "http://export.arxiv.org/api/query?id_list=2609.00065) before writing the reference and take"
     }
    ],
-   "repo_stars": 59657,
+   "repo_stars": 59806,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-10-01",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works"
   },
@@ -3268,11 +3268,11 @@
      "evidence": "os.environ[\"HF_TOKEN\"] = \"your_token\""
     }
    ],
-   "repo_stars": 15031,
+   "repo_stars": 15069,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2025-12-17",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -3296,7 +3296,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-05-15",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -3316,11 +3316,11 @@
    "repo_license": "unverified",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 12866,
+   "repo_stars": 12909,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-06-24",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -3344,7 +3344,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-08-12",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works"
   },
@@ -3385,7 +3385,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-23",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -3405,11 +3405,11 @@
    "repo_license": "Apache-2.0",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 56235,
+   "repo_stars": 56411,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-19",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works_with_caveats"
   },
@@ -3429,11 +3429,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 715,
+   "repo_stars": 720,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-09-30",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -3453,11 +3453,11 @@
    "repo_license": "unverified",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 824,
+   "repo_stars": 825,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-09-21",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -3477,11 +3477,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 247,
+   "repo_stars": 248,
    "stars_scope": "whole_repo_is_skill",
    "path_last_commit": "2026-11-19",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -3510,11 +3510,11 @@
      "evidence": "| ElevenLabs | 3 (premium) | `pip install elevenlabs` + `ELEVENLABS_API_KEY` |"
     }
    ],
-   "repo_stars": 1209,
+   "repo_stars": 1211,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-03-04",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -3534,11 +3534,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 4619,
+   "repo_stars": 4658,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-26",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -3575,11 +3575,11 @@
      "evidence": "### Option 2 \u2014 MCP server (`claimcite mcp`)"
     }
    ],
-   "repo_stars": 6,
+   "repo_stars": 7,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-30",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -3608,11 +3608,11 @@
      "evidence": "http://export.arxiv.org/api/query?id_list=2609.00065) before writing the reference and take"
     }
    ],
-   "repo_stars": 59657,
+   "repo_stars": 59806,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-10-01",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works_with_caveats"
   },
@@ -3636,7 +3636,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-06-30",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -3656,11 +3656,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 774,
+   "repo_stars": 776,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-07-15",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -3680,11 +3680,11 @@
    "repo_license": "unverified",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 1293,
+   "repo_stars": 1307,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-12-03",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -3708,7 +3708,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-05-15",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -3728,11 +3728,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 54,
+   "repo_stars": 53,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-10-25",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -3752,11 +3752,11 @@
    "repo_license": "unverified",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 861,
+   "repo_stars": 863,
    "stars_scope": "whole_repo_is_skill",
-   "path_last_commit": "2026-12-05",
+   "path_last_commit": "2026-12-06",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -3776,11 +3776,11 @@
    "repo_license": "unverified",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 586,
+   "repo_stars": 590,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-12",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -3800,11 +3800,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 715,
+   "repo_stars": 720,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-10-10",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works"
   },
@@ -3828,7 +3828,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-14",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -3852,7 +3852,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-05-08",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -3876,7 +3876,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-05-08",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works"
   },
@@ -3896,11 +3896,11 @@
    "repo_license": "unverified",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 824,
+   "repo_stars": 825,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-06-02",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -3920,11 +3920,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 498,
+   "repo_stars": 499,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-28",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -3948,7 +3948,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-07-16",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works"
   },
@@ -3972,7 +3972,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-07-16",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works"
   },
@@ -3992,11 +3992,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 8819,
+   "repo_stars": 8859,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-06-20",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -4020,7 +4020,7 @@
    "stars_scope": "whole_repo_is_skill",
    "path_last_commit": "2026-03-18",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -4040,11 +4040,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 381,
+   "repo_stars": 380,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-04-05",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -4064,11 +4064,11 @@
    "repo_license": "unverified",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 586,
+   "repo_stars": 590,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-12",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -4097,11 +4097,11 @@
      "evidence": "**Enforcement (v3.9.2):** Phase Boundary blocks on Bucket A agents + advisory verifier (`scripts/check_pipeline_integrity.py`) + a PreToolUse write-scope guard "
     }
    ],
-   "repo_stars": 59728,
+   "repo_stars": 59913,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-12-01",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -4142,7 +4142,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-08-10",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -4162,11 +4162,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 4619,
+   "repo_stars": 4658,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-25",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -4190,7 +4190,7 @@
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-11-07",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works_with_caveats"
   },
@@ -4210,11 +4210,11 @@
    "repo_license": "MIT",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 418,
+   "repo_stars": 419,
    "stars_scope": "monorepo_subpath_not_attributable",
-   "path_last_commit": "2026-11-22",
+   "path_last_commit": "2026-12-07",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works_with_caveats"
   },
@@ -4234,11 +4234,11 @@
    "repo_license": "unverified",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 712,
+   "repo_stars": 711,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-06-16",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -4258,11 +4258,11 @@
    "repo_license": "unverified",
    "license_conflict": false,
    "capabilities": [],
-   "repo_stars": 712,
+   "repo_stars": 711,
    "stars_scope": "monorepo_subpath_not_attributable",
    "path_last_commit": "2026-06-16",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "static",
    "audit_verdict": null
   },
@@ -4286,7 +4286,7 @@
    "stars_scope": "whole_repo_is_skill",
    "path_last_commit": "2026-08-20",
    "stale": false,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "audit_level": "hands_on",
    "audit_verdict": "works"
   }
