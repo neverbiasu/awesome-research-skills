@@ -3548,8 +3548,8 @@
    "path_last_commit": "2026-12-08",
    "stale": false,
    "checked_at": "2026-12-12",
-   "audit_level": "static",
-   "audit_verdict": null
+   "audit_level": "hands_on",
+   "audit_verdict": "works_with_caveats"
   },
   {
    "id": "ccf-paper-writer",
