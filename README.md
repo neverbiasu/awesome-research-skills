@@ -333,6 +333,8 @@ Every entry is read and checked against its repository — license, last commit,
 
 - [Academic Presentations & Demo Video](https://github.com/OpenLAIR/dr-claw/tree/HEAD/skills/making-academic-presentations) - Turns a paper into a slide deck and optionally a narrated demo video, covering script drafting, slide generation, text-to-speech narration, and video assembly.
 
+- [Camera Ready](https://github.com/aalquwayfili/camera-ready-skills/tree/HEAD/skills/camera-ready) - Checks a paper against the target venue's current author guidelines before submission and reports what is blocking, what should be fixed, and what is polish, without editing claims or numbers.
+
 - [CCF Paper Writer](https://github.com/mikubaka88/CCFA-Skills/tree/HEAD/ccf-paper-writer) - Plans, drafts, revises, and venue-adapts research paper text for CCF-ranked venues while preserving the user's own idea scope and evidence.
 
 - [claimcite](https://github.com/wasabihu/claimcite/tree/HEAD/skills/claimcite) - Verifies DOIs, PMIDs, arXiv IDs, retractions, BibTeX/LaTeX references, and verbatim quotes against official registries (doi.org, PubMed, Crossref, OpenAlex, PMC/Europe PMC) with zero runtime dependencies.
