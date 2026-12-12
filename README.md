@@ -54,6 +54,8 @@ Every entry is read and checked against its repository — license, last commit,
 
 *Finding, reading, and synthesising prior work, and keeping citations honest.*
 
+- [Argo](https://github.com/taxueseek/argo) - Runs multi-engine literature and web metasearch, full-text and PDF fetching, and evidence verification across 300+ sources (including arXiv, OpenAlex, Semantic Scholar, CiNii, and Crossref in 18 languages) with citation-backed credibility scoring.
+
 - [bioRxiv Database Search](https://github.com/OpenLAIR/dr-claw/tree/HEAD/skills/biorxiv-database) - Searches bioRxiv preprint metadata and retrieves PDFs by keyword, author, date range, or subject category.
 
 - [CCF Literature Monitor](https://github.com/mikubaka88/CCFA-Skills/tree/HEAD/ccf-literature-monitor) - Monitors arXiv, OpenReview, and conference feeds for papers overlapping with a given research idea, producing actionable relax/research/follow-up signals.
