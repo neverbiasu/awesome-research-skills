@@ -1,5 +1,5 @@
 {
- "count": 156,
+ "count": 157,
  "generated_from": "data/skills.json",
  "entries": [
   {
@@ -3515,6 +3515,30 @@
    "path_last_commit": "2026-03-04",
    "stale": false,
    "checked_at": "2026-12-07",
+   "audit_level": "static",
+   "audit_verdict": null
+  },
+  {
+   "id": "camera-ready",
+   "name": "Camera Ready",
+   "category": "writing_submission",
+   "repo": "aalquwayfili/camera-ready-skills",
+   "path": "skills/camera-ready",
+   "url": "https://github.com/aalquwayfili/camera-ready-skills/tree/HEAD/skills/camera-ready",
+   "description": "Checks a paper against the target venue's current author guidelines before submission and reports what is blocking, what should be fixed, and what is polish, without editing claims or numbers.",
+   "form": "skill",
+   "lang": "en",
+   "required_capabilities": "",
+   "license": null,
+   "license_scope": null,
+   "repo_license": null,
+   "license_conflict": null,
+   "capabilities": [],
+   "repo_stars": null,
+   "stars_scope": null,
+   "path_last_commit": null,
+   "stale": null,
+   "checked_at": null,
    "audit_level": "static",
    "audit_verdict": null
   },

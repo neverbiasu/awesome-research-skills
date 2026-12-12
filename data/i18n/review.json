@@ -1,5 +1,6 @@
 {
  "ja": [
+  "camera-ready",
   "claimcite",
   "dataset-codebook-generator",
   "dataset-version-manifest",
@@ -20,6 +21,7 @@
   "survey-weighting"
  ],
  "ko": [
+  "camera-ready",
   "claimcite",
   "dataset-codebook-generator",
   "dataset-version-manifest",
@@ -40,6 +42,7 @@
   "survey-weighting"
  ],
  "zh": [
+  "camera-ready",
   "dataset-codebook-generator",
   "dataset-version-manifest",
   "grounded-theory",

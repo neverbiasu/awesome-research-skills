@@ -16,6 +16,7 @@
  "aris-proof-writer": "Drafts and completes rigorous mathematical proofs of theorems, lemmas, and propositions from a stated result and its assumptions.",
  "benchmark-research-skill": "Surveys papers in a research direction to extract the benchmarks, datasets, metrics, and evaluation protocols in common use, or extracts them from a single given paper.",
  "biorender-mechanism-figures": "Plans pathway maps, signaling diagrams, and graphical abstracts mechanism-first, then builds image-model prompts targeting vector or 300-600 DPI print output.",
+ "camera-ready": "Checks a paper against the target venue's current author guidelines before submission and reports what is blocking, what should be fixed, and what is polish, without editing claims or numbers.",
  "ccf-experiment-designer": "Designs an evidence package for a CCF-venue paper, covering datasets, baselines, metrics, and ablations.",
  "ccf-figure": "Classifies a paper's research type and mechanism to select an appropriate diagram structure — pipeline, architecture, comparison matrix, ablation matrix, or taxonomy tree — rather than mechanically applying one fixed template.",
  "ccf-literature-monitor": "Monitors arXiv, OpenReview, and conference feeds for papers overlapping with a given research idea, producing actionable relax/research/follow-up signals.",

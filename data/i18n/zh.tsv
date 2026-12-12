@@ -15,6 +15,7 @@ aris-mermaid-diagram	根据自然语言描述生成 Mermaid 图并校验语法�
 aris-proof-writer	根据给定的结论及其假设，起草并补全定理、引理和命题的严格数学证明。
 benchmark-research-skill	调研某一研究方向的论文，提取常用的基准、数据集、指标和评测协议；也可从单篇论文中提取。
 biorender-mechanism-figures	以机制为先规划通路图、信号图和图形摘要，再生成面向矢量或 300–600 DPI 印刷输出的图像模型提示词。
+camera-ready	在投稿前依据目标期刊的当前作者指南检查论文，报告阻碍项、应修复项和润色项，且不修改论断或数据。
 ccf-experiment-designer	为 CCF 会议或期刊论文设计证据包，涵盖数据集、基线、指标和消融实验。
 ccf-figure	根据论文的研究类型和机制选择合适的图结构（流程、架构、对比矩阵、消融矩阵或分类树），而不是机械套用固定模板。
 ccf-literature-monitor	监控 arXiv、OpenReview 和会议更新中与给定研究想法重叠的论文，给出可执行的放心/调研/跟进信号。
