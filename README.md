@@ -82,6 +82,8 @@ Every entry is read and checked against its repository — license, last commit,
 
 - [Paper Analyzer](https://github.com/zsyggg/paper-craft-skills/tree/HEAD/skills/paper-analyzer) `zh` - Converts an academic paper into a detailed HTML article via a six-round workflow with code search, formula rendering, and diagrams.
 
+- [Paper2Scroll](https://github.com/khuang9104/paper2scroll/tree/HEAD/skills/paper2scroll) - Turns research papers into source-backed vertical infographics, with one map per input PDF, a claim and evidence table, and cross-paper synthesis maps.
+
 - [Patent Research](https://github.com/borghei/Claude-Skills/tree/HEAD/research/patent) - Conducts patent prior-art searches, IP landscape mapping, and patentability assessment for technology research.
 
 - [Qinyan Citation](https://github.com/LeonChaoX/qinyan-academic-skills/tree/HEAD/skills/沁言学术skills/qinyan-citation) `zh` - Generates formatted academic citations in GB/T 7714, IEEE, APA, MLA, Chicago, Harvard, and Vancouver styles by searching literature through the Qinyan Academic OpenAPI.
