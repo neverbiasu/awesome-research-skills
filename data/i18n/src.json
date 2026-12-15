@@ -116,6 +116,7 @@
  "paper-lifecycle-review-revision": "Structured review and revision workflow for academic manuscripts with six operating modes scaled to effort level.",
  "paper-proof": "Checks a LaTeX paper before submission: references looked up in Crossref, OpenAlex, Semantic Scholar and arXiv, bold numbers, claimed gains and abstract numbers checked against the tables, with file and line for every finding.",
  "paper2code": "Turns an arXiv paper into a citation-anchored Python implementation, tagging each module to the paper section it implements and flagging rather than guessing at ambiguities.",
+ "paper2scroll": "Turns research papers into source-backed vertical infographics, with one map per input PDF, a claim and evidence table, and cross-paper synthesis maps.",
  "paperbanana": "Generates publication-quality academic diagrams and pipeline figures from a paper's methodology text and figure caption, orchestrating a multi-agent pipeline (Retriever, Planner, Stylist, Visualizer, Critic) targeting venues like NeurIPS, ICML, and ACL.",
  "paperfit-float-optimizer": "Fixes LaTeX float placement defects — distance from first reference, width mismatch, clustering, page orphaning — in academic paper source code.",
  "paperfit-overflow-repair": "Fixes LaTeX overflow defects — overfull boxes, long formulas, and URL overflows — starting from layout-only edits and escalating to delegated rewording when layout alone cannot fit it.",

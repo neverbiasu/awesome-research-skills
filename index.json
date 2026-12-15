@@ -1,5 +1,5 @@
 {
- "count": 157,
+ "count": 158,
  "generated_from": "data/skills.json",
  "entries": [
   {
@@ -631,6 +631,30 @@
    "path_last_commit": "2026-05-21",
    "stale": false,
    "checked_at": "2026-12-12",
+   "audit_level": "static",
+   "audit_verdict": null
+  },
+  {
+   "id": "paper2scroll",
+   "name": "Paper2Scroll",
+   "category": "lit_review",
+   "repo": "khuang9104/paper2scroll",
+   "path": "skills/paper2scroll",
+   "url": "https://github.com/khuang9104/paper2scroll/tree/HEAD/skills/paper2scroll",
+   "description": "Turns research papers into source-backed vertical infographics, with one map per input PDF, a claim and evidence table, and cross-paper synthesis maps.",
+   "form": "skill",
+   "lang": "en",
+   "required_capabilities": "",
+   "license": null,
+   "license_scope": null,
+   "repo_license": null,
+   "license_conflict": null,
+   "capabilities": [],
+   "repo_stars": null,
+   "stars_scope": null,
+   "path_last_commit": null,
+   "stale": null,
+   "checked_at": null,
    "audit_level": "static",
    "audit_verdict": null
   },

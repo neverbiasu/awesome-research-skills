@@ -115,6 +115,7 @@ paper-lifecycle-rebuttal-response	通过分诊、策略、起草和语气修复�
 paper-lifecycle-review-revision	面向学术稿件的结构化审阅与修改工作流，提供六种按投入程度分级的运行模式。
 paper-proof	在提交前检查 LaTeX 论文：在 Crossref、OpenAlex、Semantic Scholar 和 arXiv 中核查参考文献，核对加粗数字、声称的提升幅度以及摘要数字与表格的一致性，并为每一项发现标注文件和行号。
 paper2code	把 arXiv 论文转成带引用锚点的 Python 实现，为每个模块标注它实现的论文章节；遇到含糊之处会标出而不是猜测。
+paper2scroll	将研究论文转化为基于原文来源的纵向信息图，每张信息图对应一份 PDF 输入，包含论断与证据表格以及跨论文综合图谱。
 paperbanana	根据论文的方法描述和图注生成可发表质量的学术示意图和流程图，由多智能体流程（Retriever、Planner、Stylist、Visualizer、Critic）协作完成，面向 NeurIPS、ICML、ACL 等会议。
 paperfit-float-optimizer	修复学术论文 LaTeX 源码中的浮动体位置问题：离首次引用太远、宽度不匹配、扎堆和孤页。
 paperfit-overflow-repair	修复 LaTeX 溢出问题（overfull box、过长公式和 URL 溢出），先只做版式调整，版式无法解决时再升级为委托改写措辞。
