@@ -87,6 +87,7 @@
  "map-research-sites": "Validates tabular longitude and latitude data and renders reproducible SVG site maps, applying a per-row public, generalized, or restricted visibility policy with coordinate rounding.",
  "materials-ontology-explorer": "Resolves canonical CMSO and ASMO ontology terms for computational materials data, checking class hierarchies and property domain and range before a relationship is asserted.",
  "mechanism-skills": "Routes a mechanism question to one of eleven method families by the signal each uses, then requires reading that family's and submethod's files before running anything, with cost, advantages, and limitations stated per family.",
+ "mechanism-skills-2": "Routes a mechanism question to one of eleven method families by the signal each uses, then requires reading that family's and submethod's files before running anything, with cost, advantages, and limitations stated per family.",
  "medical-manuscript-peer-review": "Drafts a structured referee report on another author's manuscript in a journal's format, with scripted gates that keep recommendations out of the author-facing comments.",
  "medsci-analyze-stats": "Generates reproducible Python or R code for diagnostic accuracy, agreement, survival, propensity-score, and survey-weighted analyses, with a protected-health-information check before reading any data file.",
  "medsci-design-study": "Reviews cohort logic, comparator choice, and validation strategy for medical studies to surface leakage and validity risks before analysis begins.",
