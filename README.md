@@ -205,6 +205,8 @@ Every entry is read and checked against its repository — license, last commit,
 
 *Running experiments, tracking what happened, and making the result reproducible by someone else.*
 
+- [AION Forecast Audit](https://github.com/ztxtech/aion/tree/HEAD/skills/ztxtech-aion-forecast-audit) - Checks whether two forecast backtests scored the same origins and targets, recomputes errors on shared rows with one evaluator, and reports coverage by horizon.
+
 - [Benchmark Research Skill](https://github.com/eternalwavee/benchmark-research-skill) - Surveys papers in a research direction to extract the benchmarks, datasets, metrics, and evaluation protocols in common use, or extracts them from a single given paper.
 
 - [Bulk RNA-seq Pipeline](https://github.com/K-Dense-AI/scientific-agent-skills/tree/HEAD/skills/bulk-rnaseq) - Takes bulk RNA-seq reads through quality control, trimming, alignment, and quantification to a gene-level count matrix, gating on experimental design and strandedness before differential expression.
