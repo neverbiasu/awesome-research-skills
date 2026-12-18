@@ -72,6 +72,8 @@ Every entry is read and checked against its repository — license, last commit,
 
 - [LitLLM](https://github.com/litllm/litllm/tree/HEAD/skill) - Generates ranked paper candidates and related-work section summaries from a paper draft, using LLM-driven debate ranking over Semantic Scholar, arXiv, and OpenAlex with citation-graph expansion.
 
+- [Medical Q&A Research](https://github.com/healthvietnam/healthvietnam.com/tree/HEAD/skills/medical-qa-research) - Retrieves cited clinical, symptom, medication, and preventive-care evidence across eight languages from a curated medical library, pairing red-flag triage with canonical reference URLs.
+
 - [MinerU Skill](https://github.com/nebutra/mineru-skill/tree/HEAD/skills/mineru) - Parses academic PDFs into clean Markdown with table and formula extraction, using MinerU's free Agent API or token-based Standard API.
 
 - [Nature Citation](https://github.com/Yuan1z0825/nature-skills/tree/HEAD/skills/nature-citation) - Adds citations to manuscript text by searching only Nature Portfolio, AAAS Science, and Cell Press titles, filtered by date, and exports a single reference-manager file.
