@@ -239,6 +239,8 @@ Every entry is read and checked against its repository — license, last commit,
 
 - [Replication Package](https://github.com/pedrohcgs/claude-code-my-workflow/tree/HEAD/.claude/skills/replication-package) - Assembles submission-ready reproducibility materials to the AEA Data and Code Availability Standard, including a README, dataset manifest, computational-requirements capture, a table/figure-to-script map, and a confidential-data deposit plan.
 
+- [Repo to Notebooks](https://github.com/ToadPresident/repo-to-notebooks/tree/HEAD) - Turns a research/code repository into a suite of self-contained, cross-platform Jupyter notebooks (an end-to-end overview plus one volume per method module), with a fact baseline, builder-script drift assertions, bilingual zh/en pairs gated by AST/structure/numerical parity, and Colab readiness; ships an anonymized worked example.
+
 - [Running Cluster Experiments](https://github.com/chgagne/claude-skills-research/tree/HEAD/running-cluster-experiments) - Covers the methodology of multi-job experiment campaigns on Slurm clusters — walltime sizing, job and array shaping, submission order, and diagnosing runs that produced nothing or silently used the wrong configuration.
 
 - [Verify Results](https://github.com/ShaishavMaisuria/research-paper-lifecycle-skills/tree/HEAD/skills/verify-results) - Audits whether metrics produced by an author's own local code still match the tables and claims reported in their paper, within stated tolerances, and reports mismatches separately from reproduction failures.
