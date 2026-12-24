@@ -80,6 +80,8 @@ Every entry is read and checked against its repository — license, last commit,
 
 - [NotebookLM Skill](https://github.com/pleaseprompto/notebooklm-skill) - Queries Google NotebookLM notebooks from Claude Code for citation-backed, source-grounded answers via browser automation.
 
+- [OniScholar](https://github.com/onischolar/skills/tree/HEAD/onischolar) - Searches a local library of Markdown and PDF papers, reads full text with page numbers, writes evidence notes back to each paper, and renders bibliographies in any CSL style.
+
 - [Paper Analyzer](https://github.com/zsyggg/paper-craft-skills/tree/HEAD/skills/paper-analyzer) `zh` - Converts an academic paper into a detailed HTML article via a six-round workflow with code search, formula rendering, and diagrams.
 
 - [Paper2Scroll](https://github.com/khuang9104/paper2scroll/tree/HEAD/skills/paper2scroll) - Turns research papers into source-backed vertical infographics, with one map per input PDF, a claim and evidence table, and cross-paper synthesis maps.
