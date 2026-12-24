@@ -58,6 +58,8 @@ Every entry is read and checked against its repository — license, last commit,
 
 - [CCF Literature Monitor](https://github.com/mikubaka88/CCFA-Skills/tree/HEAD/ccf-literature-monitor) - Monitors arXiv, OpenReview, and conference feeds for papers overlapping with a given research idea, producing actionable relax/research/follow-up signals.
 
+- [Yuxuan Citations (Verified BibTeX & MCP Hub)](https://github.com/reacher-z/citation/tree/HEAD/skills/yuxuan-citations) - Searches, verifies, and cites 50 AI agent, benchmark, RSI, and multimodal papers with exact canonical BibTeX keys (`CITEME.bib`), SQLite FTS5, and zero-dependency MCP/CLI tooling.
+
 - [CNKI Skills](https://github.com/cookjohn/cnki-skills/tree/HEAD/skills/cnki-search) - Searches and extracts metadata from CNKI, China's primary academic database, via Chrome DevTools browser automation.
 
 - [Critical Integrative Review](https://github.com/ozzyzhou99/critical-integrative-review-skill/tree/HEAD/write-critical-literature-review) - Builds a theory-developing literature review around a guiding question using a claim-source ledger and synthesis matrix, and blocks article-by-article summary and unsupported gap claims.
