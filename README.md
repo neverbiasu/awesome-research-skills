@@ -58,6 +58,8 @@ Every entry is read and checked against its repository — license, last commit,
 
 - [CCF Literature Monitor](https://github.com/mikubaka88/CCFA-Skills/tree/HEAD/ccf-literature-monitor) - Monitors arXiv, OpenReview, and conference feeds for papers overlapping with a given research idea, producing actionable relax/research/follow-up signals.
 
+- [Check References](https://github.com/founden-bot/citation-skills/tree/HEAD/skills/check-references) - Looks up every reference of a list in OpenAlex, Crossref, Europe PMC and DataCite, and reports the ones that do not exist, carry wrong details or were retracted.
+
 - [CNKI Skills](https://github.com/cookjohn/cnki-skills/tree/HEAD/skills/cnki-search) - Searches and extracts metadata from CNKI, China's primary academic database, via Chrome DevTools browser automation.
 
 - [Critical Integrative Review](https://github.com/ozzyzhou99/critical-integrative-review-skill/tree/HEAD/write-critical-literature-review) - Builds a theory-developing literature review around a guiding question using a claim-source ledger and synthesis matrix, and blocks article-by-article summary and unsupported gap claims.
