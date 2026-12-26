@@ -387,6 +387,8 @@ Every entry is read and checked against its repository — license, last commit,
 
 - [Academic Paper Reviewer](https://github.com/Imbad0202/academic-research-skills/tree/HEAD/academic-paper-reviewer) - Simulates a five-person international journal peer-review panel with field-specific reviewer personas, producing structured editorial decisions and revision roadmaps.
 
+- [AE Mock Review](https://github.com/hakuitachi/autoresearch-me-research-agent-kit/tree/HEAD/skills/05-ae-mock-review) - Runs a pre-submission mock review of the author's own manuscript with separate methodologist and empirical reviewer passes and an associate editor or area chair meta-review, scored against IEEE journal or ML conference rubrics.
+
 - [Anti-Autoresearch](https://github.com/wanshuiyin/Anti-Autoresearch/tree/HEAD/workflows/anti-autoresearch) - Orchestrates a reviewer-side integrity forensics sweep of a research paper — building a span-anchored evidence ledger, fanning out cross-model auditors for citation, experiment, consistency, and baseline-comparison fabrication, then computing a deterministic verdict for a human reviewer.
 
 - [CCF Paper Reviewer](https://github.com/mikubaka88/CCFA-Skills/tree/HEAD/ccf-paper-reviewer) - Reviews a manuscript against CCF/target-venue criteria across novelty, soundness, evidence, writing quality, and format compliance, simulating a reviewer/AC panel.
