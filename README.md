@@ -88,6 +88,8 @@ Every entry is read and checked against its repository — license, last commit,
 
 - [Qinyan Citation](https://github.com/LeonChaoX/qinyan-academic-skills/tree/HEAD/skills/沁言学术skills/qinyan-citation) `zh` - Generates formatted academic citations in GB/T 7714, IEEE, APA, MLA, Chicago, Harvard, and Vancouver styles by searching literature through the Qinyan Academic OpenAPI.
 
+- [Read Documents (ReadAnyDoc)](https://github.com/arpitpatel25/ReadAnyDoc/tree/HEAD/plugins/readanydoc-skills/skills/read-documents) - Converts papers, scans, and Office files to Markdown and pulls chosen fields into JSON with a page-level citation for most values, using a vision model on the user's own Anthropic key.
+
 - [SLR PRISMA](https://github.com/keemanxp/slr-prisma) - Guides a systematic literature review through the full 27-item PRISMA 2020 checklist, producing a journal-format Word manuscript, an annotated PRISMA flow diagram, and APA 7th referencing, explicitly excluding meta-analysis and statistical pooling.
 
 - [Surveying Literature](https://github.com/chgagne/claude-skills-research/tree/HEAD/surveying-literature) - Finds related work a draft may have missed by expanding outward through the citation graph and searching the draft's topic independently, grading each candidate by how much it threatens the novelty claim.
