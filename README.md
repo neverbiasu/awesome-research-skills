@@ -58,8 +58,6 @@ Every entry is read and checked against its repository — license, last commit,
 
 - [CCF Literature Monitor](https://github.com/mikubaka88/CCFA-Skills/tree/HEAD/ccf-literature-monitor) - Monitors arXiv, OpenReview, and conference feeds for papers overlapping with a given research idea, producing actionable relax/research/follow-up signals.
 
-- [Yuxuan Citations (Verified BibTeX & MCP Hub)](https://github.com/reacher-z/citation/tree/HEAD/skills/yuxuan-citations) - Searches, verifies, and cites 50 AI agent, benchmark, RSI, and multimodal papers with exact canonical BibTeX keys (`CITEME.bib`), SQLite FTS5, and zero-dependency MCP/CLI tooling.
-
 - [CNKI Skills](https://github.com/cookjohn/cnki-skills/tree/HEAD/skills/cnki-search) - Searches and extracts metadata from CNKI, China's primary academic database, via Chrome DevTools browser automation.
 
 - [Critical Integrative Review](https://github.com/ozzyzhou99/critical-integrative-review-skill/tree/HEAD/write-critical-literature-review) - Builds a theory-developing literature review around a guiding question using a claim-source ledger and synthesis matrix, and blocks article-by-article summary and unsupported gap claims.
@@ -95,6 +93,8 @@ Every entry is read and checked against its repository — license, last commit,
 - [Surveying Literature](https://github.com/chgagne/claude-skills-research/tree/HEAD/surveying-literature) - Finds related work a draft may have missed by expanding outward through the citation graph and searching the draft's topic independently, grading each candidate by how much it threatens the novelty claim.
 
 - [Wenxian](https://github.com/njzjz/wenxian/tree/HEAD/skill) - Generates a BibTeX entry from a DOI, PMID, arXiv ID, or paper title by querying CrossRef, PubMed, arXiv, Semantic Scholar, and ChemRxiv.
+
+- [Yuxuan Citations](https://github.com/reacher-z/citation/tree/HEAD/skills/yuxuan-citations) - Searches a curated collection of AI papers and verifies BibTeX entries against the original bibliography.
 
 ## Study Design & Protocol
 
