@@ -88,6 +88,8 @@ Every entry is read and checked against its repository — license, last commit,
 
 - [Qinyan Citation](https://github.com/LeonChaoX/qinyan-academic-skills/tree/HEAD/skills/沁言学术skills/qinyan-citation) `zh` - Generates formatted academic citations in GB/T 7714, IEEE, APA, MLA, Chicago, Harvard, and Vancouver styles by searching literature through the Qinyan Academic OpenAPI.
 
+- [Scholarly Literature Review](https://github.com/FuelMyAgent/scholarly-research/tree/HEAD/skills/literature-review) - Writes a structured overview from OpenAlex and Semantic Scholar abstracts, with a numbered source per claim and a repeatable search log, using paid Apify Actors.
+
 - [SLR PRISMA](https://github.com/keemanxp/slr-prisma) - Guides a systematic literature review through the full 27-item PRISMA 2020 checklist, producing a journal-format Word manuscript, an annotated PRISMA flow diagram, and APA 7th referencing, explicitly excluding meta-analysis and statistical pooling.
 
 - [Surveying Literature](https://github.com/chgagne/claude-skills-research/tree/HEAD/surveying-literature) - Finds related work a draft may have missed by expanding outward through the citation graph and searching the draft's topic independently, grading each candidate by how much it threatens the novelty claim.
