@@ -1,6 +1,8 @@
 {
  "ja": [
+  "aion-forecast-audit",
   "camera-ready",
+  "claim-audit",
   "claimcite",
   "dataset-codebook-generator",
   "dataset-version-manifest",
@@ -8,6 +10,7 @@
   "hypothesis-generation",
   "idea-generation",
   "interp-cli",
+  "journal-atlas",
   "jp-essay-scientific",
   "literature-weakness-scanner",
   "mechanism-skills",
@@ -23,7 +26,9 @@
   "survey-weighting"
  ],
  "ko": [
+  "aion-forecast-audit",
   "camera-ready",
+  "claim-audit",
   "claimcite",
   "dataset-codebook-generator",
   "dataset-version-manifest",
@@ -31,6 +36,7 @@
   "hypothesis-generation",
   "idea-generation",
   "interp-cli",
+  "journal-atlas",
   "jp-essay-scientific",
   "literature-weakness-scanner",
   "mechanism-skills",
@@ -46,13 +52,16 @@
   "survey-weighting"
  ],
  "zh": [
+  "aion-forecast-audit",
   "camera-ready",
+  "claim-audit",
   "dataset-codebook-generator",
   "dataset-version-manifest",
   "grounded-theory",
   "hypothesis-generation",
   "idea-generation",
   "interp-cli",
+  "journal-atlas",
   "jp-essay-scientific",
   "literature-weakness-scanner",
   "mechanism-skills",

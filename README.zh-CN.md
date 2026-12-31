@@ -1,4 +1,4 @@
-# Awesome Research Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Skills](https://img.shields.io/badge/skills-158-blue?style=flat) [![Last Commit](https://img.shields.io/github/last-commit/neverbiasu/awesome-research-skills?style=flat)](https://github.com/neverbiasu/awesome-research-skills/commits/main)
+# Awesome Research Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Skills](https://img.shields.io/badge/skills-161-blue?style=flat) [![Last Commit](https://img.shields.io/github/last-commit/neverbiasu/awesome-research-skills?style=flat)](https://github.com/neverbiasu/awesome-research-skills/commits/main)
 
 [English](README.md) · 简体中文 · [日本語](README.ja.md) · [한국어](README.ko.md)
 
@@ -6,7 +6,7 @@
 
 选题 → 文献 → 研究设计 → 方法与理论 → 数据 → 训练 → 示意图 → 实验 → 统计 → 定性 → 可解释性 → 绘图 → 写作 → 同行评审
 
-共 158 个 skill，逐个阅读、逐个挑选。每一条都指向一个具体的 `SKILL.md` 目录，而不是一个“里面可能有点东西”的仓库。收录的是你自己动手做的那些步骤：查找已有工作、设计研究、把方法形式化、整理数据、跑实验、统计分析、定性分析、作图、写作、同行评审。完整的自动科研流水线和 MLOps/部署工具不在收录范围内。
+共 161 个 skill，逐个阅读、逐个挑选。每一条都指向一个具体的 `SKILL.md` 目录，而不是一个“里面可能有点东西”的仓库。收录的是你自己动手做的那些步骤：查找已有工作、设计研究、把方法形式化、整理数据、跑实验、统计分析、定性分析、作图、写作、同行评审。完整的自动科研流水线和 MLOps/部署工具不在收录范围内。
 
 每一条都对照其仓库读过并核对过（许可证、最近提交、运行所需的网络/凭据/hook），不收模板批量生成或已无人维护的条目。其中 56 条还按一份书面规范逐步动手走过一遍。数据核对至 2026-12-21；每条属于 `static check` 还是 `audited: <结论>`，记录在 `index.json` 中，定义见下文“这些条目是怎么检查的”。
 
@@ -206,11 +206,15 @@
 
 *运行实验、记录过程，并让别人能复现结果。*
 
+- [AION Forecast Audit](https://github.com/ztxtech/aion/tree/HEAD/skills/ztxtech-aion-forecast-audit) - 检查两次预测回测是否评分了相同的来源和目标，使用同一评估器在共享行上重新计算误差，并按预测周期报告覆盖率。
+
 - [Benchmark Research Skill](https://github.com/eternalwavee/benchmark-research-skill) - 调研某一研究方向的论文，提取常用的基准、数据集、指标和评测协议；也可从单篇论文中提取。
 
 - [Bulk RNA-seq Pipeline](https://github.com/K-Dense-AI/scientific-agent-skills/tree/HEAD/skills/bulk-rnaseq) - 把 bulk RNA-seq 读段经质量控制、修剪、比对和定量处理成基因水平的计数矩阵，并在差异表达分析前检查实验设计和链特异性。
 
 - [CCF Experiment Designer](https://github.com/mikubaka88/CCFA-Skills/tree/HEAD/ccf-experiment-designer) - 为 CCF 会议或期刊论文设计证据包，涵盖数据集、基线、指标和消融实验。
+
+- [Claim Audit](https://github.com/DeepNeuron/open-recursion/tree/HEAD/skills/claim-audit) - 将报告的基准增益与实际试验数量和缺失结果进行核对，并确定支持独立重复声明的证据。
 
 - [Creating Analysis Projects](https://github.com/wolf5996/agentic-skills/tree/HEAD/creating-analysis-projects) - 为 R 或生物信息学分析项目搭建 read/write/checkpoints 目录结构，把不可变输入、受版本控制的代码和不入库的输出分开。
 
@@ -352,6 +356,8 @@
 
 - [Journal Adapt Writing Skill](https://github.com/wantongc/journal-adapt-writing-skill/tree/HEAD/skill) - 通过分析参考语料并逐节修改，使学术稿件适配目标期刊的写作惯例。
 
+- [Journal Atlas](https://github.com/Zaious/journal-atlas/tree/HEAD/skills/journal-atlas) - 根据目标期刊或会议的篇幅限制、费用、AI 政策和审稿惯例记录，为描述中的论文推荐合适的期刊或会议，并注明每条信息的来源或缺失。
+
 - [JP Essay Scientific](https://github.com/lucasbabur/jp-essay/tree/HEAD/scientific) - 在 Claude Code 中研究、起草和修改带引用的学术论文，在修改过程中保留来源链接的论断，并生成文内引用和参考文献列表。
 
 - [LaTeX Document Skill](https://github.com/ndpvt-web/latex-document-skill) - 处理学术写作中 LaTeX 文档的创建、编译、格式转换和文档分析。
@@ -406,9 +412,9 @@
 
 这是一份策展列表，不是认证。每一条都是有人读过它的 `SKILL.md` 之后选入的。描述说明的是这个 skill 做什么，并不代表它已在你的问题上端到端运行过。没有任何条目声称做过可执行的端到端测试，因为确实没有做过。`SKILL.md` 不是英文的条目，名称旁带有语言标记。
 
-**两级检查。** `static check`（102/158）表示已对照线上仓库核实路径、许可证、提交日期和所需能力，并读过 `SKILL.md`。`audited`（56/158）表示另外有人按书面审计规范，把 skill 自己的指令对着它附带的文件逐步走了一遍，结论为以下之一：`works`、`works with caveats`（能达到效果，但有一个需要事先知道的条件）、`unverifiable`（没有凭据、付费权限或硬件就无法评估）。审计已经移除过一些读起来不错、但除了作者本人谁也用不了的条目。
+**两级检查。** `static check`（105/161）表示已对照线上仓库核实路径、许可证、提交日期和所需能力，并读过 `SKILL.md`。`audited`（56/161）表示另外有人按书面审计规范，把 skill 自己的指令对着它附带的文件逐步走了一遍，结论为以下之一：`works`、`works with caveats`（能达到效果，但有一个需要事先知道的条件）、`unverifiable`（没有凭据、付费权限或硬件就无法评估）。审计已经移除过一些读起来不错、但除了作者本人谁也用不了的条目。
 
-**许可证、star 数、能力标记和每条的检查状态都在机器可读的索引里，不在本页行内**：[`index.json`](index.json) 和 [`index.csv`](index.csv)，与本页由同一份数据生成。如果你在意某个 skill 的许可证、是否需要网络/凭据/hook，或它确切的审计结论，打开之前先在那里查。简单说：skill 自己 frontmatter 里的 `license:` 与仓库 LICENSE 不一致时，以前者为准；`repo ★N` 是那个*仓库*的 star 数，绝不是对该 skill 的评分。这些 skill 中有 92% 位于别人更大的仓库里，一个 2 万 star 的大仓库里的 skill 可能只提交过一次、从没人用过。
+**许可证、star 数、能力标记和每条的检查状态都在机器可读的索引里，不在本页行内**：[`index.json`](index.json) 和 [`index.csv`](index.csv)，与本页由同一份数据生成。如果你在意某个 skill 的许可证、是否需要网络/凭据/hook，或它确切的审计结论，打开之前先在那里查。简单说：skill 自己 frontmatter 里的 `license:` 与仓库 LICENSE 不一致时，以前者为准；`repo ★N` 是那个*仓库*的 star 数，绝不是对该 skill 的评分。这些 skill 中有 93% 位于别人更大的仓库里，一个 2 万 star 的大仓库里的 skill 可能只提交过一次、从没人用过。
 
 每一条背后的结构性检查（内容是否充实、是否模板批量生成、仓库是否核实得上）与学科无关，这也是本列表所保证的。至于某个临床试验、定性编码或计量经济学的 skill *在你的领域里方法上是否正确*，策展人无法对这里涉及的每个学科都做出判断。请把各学科的条目当作有待评估的线索，而不是经过领域专家把关的结论。
 

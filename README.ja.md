@@ -1,4 +1,4 @@
-# Awesome Research Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Skills](https://img.shields.io/badge/skills-158-blue?style=flat) [![Last Commit](https://img.shields.io/github/last-commit/neverbiasu/awesome-research-skills?style=flat)](https://github.com/neverbiasu/awesome-research-skills/commits/main)
+# Awesome Research Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Skills](https://img.shields.io/badge/skills-161-blue?style=flat) [![Last Commit](https://img.shields.io/github/last-commit/neverbiasu/awesome-research-skills?style=flat)](https://github.com/neverbiasu/awesome-research-skills/commits/main)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · 日本語 · [한국어](README.ko.md)
 
@@ -6,7 +6,7 @@
 
 アイデア出し → 文献 → 研究デザイン → 手法と理論 → データ → 学習 → 図解 → 実験 → 統計 → 質的研究 → 解釈可能性 → 作図 → 執筆 → 査読
 
-158 件のスキルを、1つずつ読んで選びました。どの項目も、「何か役に立つものが入っているかもしれないリポジトリ」ではなく、特定の `SKILL.md` ディレクトリ1つを指しています。対象は、研究者が自分の手で行う作業です。先行研究の調査、研究デザイン、手法の定式化、データの整備、実験の実行、統計分析、質的分析、図の作成、執筆、査読を扱います。研究全体を自動で回すパイプラインや、MLOps・デプロイ用のツールは対象外です。
+161 件のスキルを、1つずつ読んで選びました。どの項目も、「何か役に立つものが入っているかもしれないリポジトリ」ではなく、特定の `SKILL.md` ディレクトリ1つを指しています。対象は、研究者が自分の手で行う作業です。先行研究の調査、研究デザイン、手法の定式化、データの整備、実験の実行、統計分析、質的分析、図の作成、執筆、査読を扱います。研究全体を自動で回すパイプラインや、MLOps・デプロイ用のツールは対象外です。
 
 すべての項目は、リポジトリと照らして内容を読み、ライセンス、最終コミット、実行に必要なもの（ネットワーク、認証情報、フック）を確認しています。テンプレートで量産されたものや放置されたものは載せていません。そのうち 56 件は、文書化した仕様に沿って手作業で手順をたどって確認しています。データは 2026-12-21 時点で GitHub と照合済みです。各項目が `static check` か `audited: <判定>` かは `index.json` に記録しており、定義は下の「各項目の確認方法」にあります。
 
@@ -206,11 +206,15 @@
 
 *実験を実行し、何が起きたかを記録し、他の人が結果を再現できるようにします。*
 
+- [AION Forecast Audit](https://github.com/ztxtech/aion/tree/HEAD/skills/ztxtech-aion-forecast-audit) - 2つの予測バックテストが同一の起点とターゲットをスコアリングしたかを照合し、共有行を1つの評価者で再計算して誤差を再算出します。ホライズン別のカバレッジを報告します。
+
 - [Benchmark Research Skill](https://github.com/eternalwavee/benchmark-research-skill) - ある研究分野の論文を調査し、よく使われるベンチマーク、データセット、指標、評価プロトコルを抽出します。単一の論文からの抽出にも対応します。
 
 - [Bulk RNA-seq Pipeline](https://github.com/K-Dense-AI/scientific-agent-skills/tree/HEAD/skills/bulk-rnaseq) - バルク RNA-seq のリードを、品質管理、トリミング、アラインメント、定量を経て遺伝子レベルのカウント行列にします。発現変動解析の前に、実験デザインとストランド情報を確認します。
 
 - [CCF Experiment Designer](https://github.com/mikubaka88/CCFA-Skills/tree/HEAD/ccf-experiment-designer) - CCF ランクの会議・論文誌向け論文のエビデンス一式を設計します。データセット、ベースライン、指標、アブレーションを扱います。
+
+- [Claim Audit](https://github.com/DeepNeuron/open-recursion/tree/HEAD/skills/claim-audit) - 報告されたベンチマークの向上を試行回数と欠損結果と突き合わせ、独立したレプリケーションを主張する根拠となるエビデンスを特定します。
 
 - [Creating Analysis Projects](https://github.com/wolf5996/agentic-skills/tree/HEAD/creating-analysis-projects) - R またはバイオインフォマティクスの解析プロジェクトを read/write/checkpoints 構成で立ち上げ、変更不可の入力、バージョン管理するコード、管理対象外の出力を分離します。
 
@@ -352,6 +356,8 @@
 
 - [Journal Adapt Writing Skill](https://github.com/wantongc/journal-adapt-writing-skill/tree/HEAD/skill) - 参照コーパスを分析し、原稿をセクションごとに改訂することで、学術原稿を投稿先ジャーナルの文章の慣行に合わせます。
 
+- [Journal Atlas](https://github.com/Zaious/journal-atlas/tree/HEAD/skills/journal-atlas) - 論文の記述に基づき、掲載誌・会議を推奨します。各会場ごとのページ制限、掲載料、AI利用ルール、査読の実態を収録したレコードと、情報源または不足部分を明示します。
+
 - [JP Essay Scientific](https://github.com/lucasbabur/jp-essay/tree/HEAD/scientific) - Claude Code 内で学術論文の調査、起草、改訂を行います。改訂後も出典との関連性を保ち、本文中の引用と参考文献リストを作成します。
 
 - [LaTeX Document Skill](https://github.com/ndpvt-web/latex-document-skill) - 学術的な執筆のための LaTeX 文書の作成、コンパイル、形式変換、文書分析を扱います。
@@ -406,9 +412,9 @@
 
 これはキュレーションしたリストであり、認証ではありません。各項目は、人が `SKILL.md` を読んだうえで選んでいます。説明文はそのスキルが何をするかを述べたもので、あなたの課題に対して最初から最後まで実行した結果の報告ではありません。実行可能なエンドツーエンドのテストを行ったと主張する項目は1つもありません。実際に行っていないからです。`SKILL.md` が英語以外で書かれている項目には、名前の横に言語タグを付けています。
 
-**確認は2段階です。** `static check`（158 件中 102 件）は、パス、ライセンス、コミット日、必要な権限や環境を実際のリポジトリで確認し、`SKILL.md` を読んだことを意味します。`audited`（158 件中 56 件）は、それに加えて、文書化した監査仕様に沿ってスキル自身の指示を同梱ファイルと照らしながら手順どおりにたどり、次のいずれかの判定を得たことを意味します。`works`、`works with caveats`（目的は果たせるが、事前に知っておくべき条件がある）、`unverifiable`（認証情報、有料アクセス、ハードウェアがないと評価できない）。監査の結果、読むかぎりは良さそうでも作者本人以外には動かせない項目を削除してきました。
+**確認は2段階です。** `static check`（161 件中 105 件）は、パス、ライセンス、コミット日、必要な権限や環境を実際のリポジトリで確認し、`SKILL.md` を読んだことを意味します。`audited`（161 件中 56 件）は、それに加えて、文書化した監査仕様に沿ってスキル自身の指示を同梱ファイルと照らしながら手順どおりにたどり、次のいずれかの判定を得たことを意味します。`works`、`works with caveats`（目的は果たせるが、事前に知っておくべき条件がある）、`unverifiable`（認証情報、有料アクセス、ハードウェアがないと評価できない）。監査の結果、読むかぎりは良さそうでも作者本人以外には動かせない項目を削除してきました。
 
-**ライセンス、スター数、権限や環境のフラグ、項目ごとの確認状況は、このページの各行ではなく、機械可読のインデックスにあります。** [`index.json`](index.json) と [`index.csv`](index.csv) で、このページと同じデータから生成しています。スキルのライセンス、ネットワーク・認証情報・フックが必要かどうか、正確な監査判定が気になる場合は、開く前にそこで調べてください。要点だけ述べると、スキル自身のフロントマターにある `license:` とリポジトリの LICENSE が食い違う場合は前者を優先します。`repo ★N` はその*リポジトリ*のスター数であり、スキル自体の評価ではありません。これらのスキルの 92% は他者のより大きなリポジトリの中にあるため、スター2万のモノレポにあるスキルでも、一度コミットされたきり誰にも使われていないことがあります。
+**ライセンス、スター数、権限や環境のフラグ、項目ごとの確認状況は、このページの各行ではなく、機械可読のインデックスにあります。** [`index.json`](index.json) と [`index.csv`](index.csv) で、このページと同じデータから生成しています。スキルのライセンス、ネットワーク・認証情報・フックが必要かどうか、正確な監査判定が気になる場合は、開く前にそこで調べてください。要点だけ述べると、スキル自身のフロントマターにある `license:` とリポジトリの LICENSE が食い違う場合は前者を優先します。`repo ★N` はその*リポジトリ*のスター数であり、スキル自体の評価ではありません。これらのスキルの 93% は他者のより大きなリポジトリの中にあるため、スター2万のモノレポにあるスキルでも、一度コミットされたきり誰にも使われていないことがあります。
 
 すべての項目に対して行っている構造面の確認（中身があるか、テンプレートの量産品でないか、リポジトリを確認できるか）は分野によらず、このリストが保証するのはその部分です。臨床試験、質的コーディング、計量経済学などのスキルが*あなたの分野で方法論的に正しいか*は、ここに含まれるすべての分野についてキュレーターが判断できることではありません。各分野の項目は、専門家の審査を経たものではなく、自分で評価するための手がかりとして扱ってください。
 

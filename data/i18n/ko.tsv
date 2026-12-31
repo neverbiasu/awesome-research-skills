@@ -1,6 +1,7 @@
 academic-paper-reviewer	분야별 심사자 페르소나 5명으로 구성된 국제 학술지 동료 심사 패널을 모의하여, 구조화된 편집 결정과 수정 로드맵을 제공합니다.
 aer-identification	실증 경제학의 인과 식별 전략을 선택하고 강건성을 점검합니다. 시차가 있는 이중차분, 약한 도구변수에 강건한 도구변수법, 회귀불연속, 통제집단합성법, shift-share 설계를 다룹니다.
 agents365-drawio-skill	.drawio XML 다이어그램을 생성하고 draw.io 데스크톱 CLI로 PNG/SVG/PDF/JPG로 내보냅니다. 순서도, 아키텍처 다이어그램, ER/UML 다이어그램, 네트워크 토폴로지, ML/DL 모델 그림(Transformer, CNN, LSTM)을 지원합니다.
+aion-forecast-audit	두 포캐스트 백테스트가 동일한 기원과 표적을 동일한 기준으로 점수화했는지 점검하고, 하나의 평가자를 사용해 공유 행에 대한 오차를 재계산하며, 지평선별 커버리지를 보고합니다.
 alterlab-qualitative-methods	주제 분석, 근거이론, 해석현상학적 분석, 문화기술지, 사례 연구의 다섯 가지 전통에 걸친 질적 연구 설계와 분석을 다루며, 신뢰성 기준도 함께 제시합니다.
 anthro-fieldwork-methods	질적 자료 수집 도구와 절차를 설계합니다. 면담 가이드, 포커스 그룹 가이드, 관찰 프로토콜, 현장 노트 템플릿, 표집 전략이 대상입니다.
 anthro-irb-protocol	질적 연구의 IRB 및 윤리 심의 프로토콜을 작성, 수정, 평가합니다. Common Rule에 따른 면제·신속·정규 심의 판정, 프로토콜 서술, 데이터 보안 계획을 다룹니다.
@@ -21,6 +22,7 @@ ccf-figure	논문의 연구 유형과 메커니즘을 분류하여, 고정된 �
 ccf-literature-monitor	arXiv, OpenReview, 학회 피드를 모니터링하여 주어진 연구 아이디어와 겹치는 논문을 찾고, '안심·조사 필요·후속 확인'의 실행 가능한 신호를 제공합니다.
 ccf-paper-reviewer	CCF 또는 투고 대상 학회의 기준에 따라 참신성, 타당성, 근거, 글의 품질, 형식 준수 측면에서 원고를 심사하며, 심사자와 영역 의장 패널을 모의합니다.
 ccf-paper-writer	CCF 등급 학회·학술지를 대상으로 논문 본문을 계획, 작성, 수정하고 투고처에 맞게 조정합니다. 사용자 자신의 아이디어 범위와 근거는 그대로 유지합니다.
+claim-audit	보고된 벤치마크 향상률을 실험 횟수와 결실 결과와 대조하여 점검하고, 독립적 재현이라는 주장에 대한 근거로 무엇인지 식별합니다.
 claimcite	DOI, PMID, arXiv ID, 재인용, BibTeX/LaTeX 참조, 원문 인용을 doi.org, PubMed, Crossref, OpenAlex, PMC/Europe PMC와 같은 공식 등록처와 대조하여 검증하며, 런타임 의존성이 없습니다.
 claude-scholar-research-ideation	5W1H 브레인스토밍, 체계적 문헌 검토, 다차원 공백 분석, SMART 연구 질문 정식화를 통해 연구 프로젝트의 시작 단계를 구조화합니다.
 cnki-skills	Chrome DevTools 브라우저 자동화를 통해 중국의 대표 학술 데이터베이스인 CNKI를 검색하고 메타데이터를 추출합니다.
@@ -61,6 +63,7 @@ hypothesis-generation	관찰 사항을 경쟁 가설, 판별 예측, 사전등�
 idea-generation	여러 후보 연구 아이디어를 생성하고 최대 5회까지 자체 비판을 거쳐 개선한 후, 흥미도·실현 가능성·신선향을 점수화하는 통합 스크립트를 사용하여 Semantic Scholar와 비교하여 독창성을 검토합니다.
 interp-cli	동봉된 CLI를 통해 GPT-2급 모델에서 로지트 렌즈, 직접 로지트 귀속, 활성화 패칭, 유도 헤드 점검, SAE 기능 조회, 스티어링을 실행하며, 해당 CLI의 테스트는 공개된 서킷 결과를 고정합니다.
 journal-adapt-writing-skill	참조 말뭉치를 분석하고 원고를 섹션별로 수정하여, 학술 원고를 투고 대상 학술지의 글쓰기 관행에 맞춥니다.
+journal-atlas	논문 설명에 맞춰 투고 가능한 학술지나 학회를 제안합니다. 각 출판물의 분량 한계, 비용, AI 규정, 심사 관행 등의 기록을 기반으로 하며, 출처 또는 정보가 부재함을 명시합니다.
 jp-essay-scientific	Claude Code에서 출처가 있는 학술 에세이를 연구, 초안 작성 및 수정하며, 수정 과정에서 출처가 연결된 주장을 보존하고 본문 내 인용과 참고 문헌 목록을 생성합니다.
 kdense-bulk-rnaseq	벌크 RNA-seq 리드를 품질 관리, 트리밍, 정렬, 정량을 거쳐 유전자 수준의 카운트 행렬로 만듭니다. 차등 발현 분석 전에 실험 설계와 가닥 방향성을 확인합니다.
 kdense-experimental-design	자료 수집 전에 연구를 계획합니다. 무작위화, 블록화, 요인 설계와 교차 설계, 군집 설계나 적응적 설계를 다룹니다.

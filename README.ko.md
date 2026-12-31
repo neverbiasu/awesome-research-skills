@@ -1,4 +1,4 @@
-# Awesome Research Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Skills](https://img.shields.io/badge/skills-158-blue?style=flat) [![Last Commit](https://img.shields.io/github/last-commit/neverbiasu/awesome-research-skills?style=flat)](https://github.com/neverbiasu/awesome-research-skills/commits/main)
+# Awesome Research Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Skills](https://img.shields.io/badge/skills-161-blue?style=flat) [![Last Commit](https://img.shields.io/github/last-commit/neverbiasu/awesome-research-skills?style=flat)](https://github.com/neverbiasu/awesome-research-skills/commits/main)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · 한국어
 
@@ -6,7 +6,7 @@
 
 아이디어 구상 → 문헌 → 연구 설계 → 방법과 이론 → 데이터 → 학습 → 다이어그램 → 실험 → 통계 → 질적 연구 → 해석 가능성 → 시각화 → 글쓰기 → 동료 심사
 
-스킬 158개를 하나씩 읽고 골랐습니다. 모든 항목은 '쓸 만한 것이 들어 있을지도 모르는 저장소'가 아니라, 특정한 `SKILL.md` 디렉터리 하나를 가리킵니다. 연구자가 직접 수행하는 단계를 대상으로 합니다. 선행 연구 찾기, 연구 설계, 방법의 형식화, 데이터 정리, 실험 수행, 통계 분석, 질적 분석, 그림 작성, 글쓰기, 동료 심사를 다룹니다. 연구 전체를 자동으로 돌리는 파이프라인과 MLOps·배포 도구는 범위에 포함하지 않습니다.
+스킬 161개를 하나씩 읽고 골랐습니다. 모든 항목은 '쓸 만한 것이 들어 있을지도 모르는 저장소'가 아니라, 특정한 `SKILL.md` 디렉터리 하나를 가리킵니다. 연구자가 직접 수행하는 단계를 대상으로 합니다. 선행 연구 찾기, 연구 설계, 방법의 형식화, 데이터 정리, 실험 수행, 통계 분석, 질적 분석, 그림 작성, 글쓰기, 동료 심사를 다룹니다. 연구 전체를 자동으로 돌리는 파이프라인과 MLOps·배포 도구는 범위에 포함하지 않습니다.
 
 모든 항목은 해당 저장소와 대조하여 읽고, 라이선스, 마지막 커밋, 실행에 필요한 것(네트워크, 자격 증명, 훅)을 확인했습니다. 템플릿으로 찍어낸 항목이나 방치된 항목은 싣지 않습니다. 그중 56개는 문서화된 명세에 따라 사람이 직접 절차를 따라가며 점검했습니다. 데이터는 2026-12-21 기준으로 GitHub와 대조했습니다. 각 항목이 `static check`인지 `audited: <판정>`인지는 `index.json`에 기록되어 있으며, 정의는 아래 '항목을 확인하는 방법'에 있습니다.
 
@@ -206,11 +206,15 @@
 
 *실험을 수행하고, 무슨 일이 있었는지 기록하며, 다른 사람이 결과를 재현할 수 있게 합니다.*
 
+- [AION Forecast Audit](https://github.com/ztxtech/aion/tree/HEAD/skills/ztxtech-aion-forecast-audit) - 두 포캐스트 백테스트가 동일한 기원과 표적을 동일한 기준으로 점수화했는지 점검하고, 하나의 평가자를 사용해 공유 행에 대한 오차를 재계산하며, 지평선별 커버리지를 보고합니다.
+
 - [Benchmark Research Skill](https://github.com/eternalwavee/benchmark-research-skill) - 특정 연구 방향의 논문을 조사하여 널리 쓰이는 벤치마크, 데이터셋, 지표, 평가 프로토콜을 추출합니다. 논문 한 편에서 추출하는 것도 가능합니다.
 
 - [Bulk RNA-seq Pipeline](https://github.com/K-Dense-AI/scientific-agent-skills/tree/HEAD/skills/bulk-rnaseq) - 벌크 RNA-seq 리드를 품질 관리, 트리밍, 정렬, 정량을 거쳐 유전자 수준의 카운트 행렬로 만듭니다. 차등 발현 분석 전에 실험 설계와 가닥 방향성을 확인합니다.
 
 - [CCF Experiment Designer](https://github.com/mikubaka88/CCFA-Skills/tree/HEAD/ccf-experiment-designer) - CCF 등급 학회·학술지 논문을 위한 근거 자료 묶음을 설계합니다. 데이터셋, 베이스라인, 지표, 절제 실험을 다룹니다.
+
+- [Claim Audit](https://github.com/DeepNeuron/open-recursion/tree/HEAD/skills/claim-audit) - 보고된 벤치마크 향상률을 실험 횟수와 결실 결과와 대조하여 점검하고, 독립적 재현이라는 주장에 대한 근거로 무엇인지 식별합니다.
 
 - [Creating Analysis Projects](https://github.com/wolf5996/agentic-skills/tree/HEAD/creating-analysis-projects) - R 또는 생물정보학 분석 프로젝트를 read/write/checkpoints 구조로 구성하여, 변경 불가능한 입력, 버전 관리되는 코드, 관리 대상이 아닌 출력을 분리합니다.
 
@@ -352,6 +356,8 @@
 
 - [Journal Adapt Writing Skill](https://github.com/wantongc/journal-adapt-writing-skill/tree/HEAD/skill) - 참조 말뭉치를 분석하고 원고를 섹션별로 수정하여, 학술 원고를 투고 대상 학술지의 글쓰기 관행에 맞춥니다.
 
+- [Journal Atlas](https://github.com/Zaious/journal-atlas/tree/HEAD/skills/journal-atlas) - 논문 설명에 맞춰 투고 가능한 학술지나 학회를 제안합니다. 각 출판물의 분량 한계, 비용, AI 규정, 심사 관행 등의 기록을 기반으로 하며, 출처 또는 정보가 부재함을 명시합니다.
+
 - [JP Essay Scientific](https://github.com/lucasbabur/jp-essay/tree/HEAD/scientific) - Claude Code에서 출처가 있는 학술 에세이를 연구, 초안 작성 및 수정하며, 수정 과정에서 출처가 연결된 주장을 보존하고 본문 내 인용과 참고 문헌 목록을 생성합니다.
 
 - [LaTeX Document Skill](https://github.com/ndpvt-web/latex-document-skill) - 학술 글쓰기를 위한 LaTeX 문서의 작성, 컴파일, 형식 변환, 문서 분석을 처리합니다.
@@ -406,9 +412,9 @@
 
 이것은 선별한 목록이지 인증이 아닙니다. 각 항목은 사람이 `SKILL.md`를 읽고 골랐습니다. 설명은 그 스킬이 무엇을 하는지를 말할 뿐, 여러분의 문제에 대해 처음부터 끝까지 실행해 본 결과를 보고하는 것이 아닙니다. 실행 가능한 엔드투엔드 테스트를 했다고 주장하는 항목은 하나도 없습니다. 실제로 하지 않았기 때문입니다. `SKILL.md`가 영어가 아닌 항목에는 이름 옆에 언어 태그를 붙였습니다.
 
-**확인은 두 단계입니다.** `static check`(158개 중 102개)는 경로, 라이선스, 커밋 날짜, 필요한 권한과 환경을 실제 저장소에서 확인하고 `SKILL.md`를 읽었다는 뜻입니다. `audited`(158개 중 56개)는 여기에 더해, 문서화된 감사 명세에 따라 스킬 자체의 지시를 함께 제공되는 파일과 대조하며 단계별로 따라가 본 뒤 다음 중 하나의 판정을 받았다는 뜻입니다. `works`, `works with caveats`(목적은 달성하지만 미리 알아야 할 조건이 있음), `unverifiable`(자격 증명, 유료 접근 권한, 하드웨어 없이는 평가할 수 없음). 감사를 통해, 읽기에는 좋아 보이지만 작성자 본인 말고는 아무도 쓸 수 없는 항목을 삭제해 왔습니다.
+**확인은 두 단계입니다.** `static check`(161개 중 105개)는 경로, 라이선스, 커밋 날짜, 필요한 권한과 환경을 실제 저장소에서 확인하고 `SKILL.md`를 읽었다는 뜻입니다. `audited`(161개 중 56개)는 여기에 더해, 문서화된 감사 명세에 따라 스킬 자체의 지시를 함께 제공되는 파일과 대조하며 단계별로 따라가 본 뒤 다음 중 하나의 판정을 받았다는 뜻입니다. `works`, `works with caveats`(목적은 달성하지만 미리 알아야 할 조건이 있음), `unverifiable`(자격 증명, 유료 접근 권한, 하드웨어 없이는 평가할 수 없음). 감사를 통해, 읽기에는 좋아 보이지만 작성자 본인 말고는 아무도 쓸 수 없는 항목을 삭제해 왔습니다.
 
-**라이선스, 스타 수, 권한 및 환경 표시, 항목별 확인 상태는 이 페이지의 각 줄이 아니라 기계가 읽을 수 있는 색인에 있습니다.** [`index.json`](index.json)과 [`index.csv`](index.csv)이며, 이 페이지와 같은 데이터에서 생성됩니다. 스킬의 라이선스, 네트워크·자격 증명·훅이 필요한지 여부, 정확한 감사 판정이 중요하다면 열어 보기 전에 거기서 찾아보세요. 요약하면, 스킬 자체의 프런트매터에 있는 `license:`와 저장소의 LICENSE가 다를 때는 전자를 따릅니다. `repo ★N`은 그 *저장소*의 스타 수이며, 스킬 자체에 대한 평가가 결코 아닙니다. 이 스킬들의 92%는 다른 사람의 더 큰 저장소 안에 있으므로, 스타 2만 개짜리 모노레포에 있는 스킬이라도 한 번 커밋된 뒤 아무도 쓰지 않았을 수 있습니다.
+**라이선스, 스타 수, 권한 및 환경 표시, 항목별 확인 상태는 이 페이지의 각 줄이 아니라 기계가 읽을 수 있는 색인에 있습니다.** [`index.json`](index.json)과 [`index.csv`](index.csv)이며, 이 페이지와 같은 데이터에서 생성됩니다. 스킬의 라이선스, 네트워크·자격 증명·훅이 필요한지 여부, 정확한 감사 판정이 중요하다면 열어 보기 전에 거기서 찾아보세요. 요약하면, 스킬 자체의 프런트매터에 있는 `license:`와 저장소의 LICENSE가 다를 때는 전자를 따릅니다. `repo ★N`은 그 *저장소*의 스타 수이며, 스킬 자체에 대한 평가가 결코 아닙니다. 이 스킬들의 93%는 다른 사람의 더 큰 저장소 안에 있으므로, 스타 2만 개짜리 모노레포에 있는 스킬이라도 한 번 커밋된 뒤 아무도 쓰지 않았을 수 있습니다.
 
 모든 항목에 적용하는 구조적 확인(내용이 충실한지, 템플릿으로 찍어낸 것이 아닌지, 저장소가 확인되는지)은 분야와 무관하며, 이 목록이 보장하는 것은 바로 그 부분입니다. 임상시험, 질적 코딩, 계량경제학 스킬이 *여러분의 분야에서 방법론적으로 올바른지*는 여기에 포함된 모든 분야에 대해 큐레이터가 판단할 수 있는 일이 아닙니다. 각 분야의 항목은 전문가의 검증을 거친 것이 아니라, 직접 평가해 볼 단서로 다루어 주세요.
 
