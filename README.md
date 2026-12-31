@@ -38,6 +38,8 @@ Every entry is read and checked against its repository — license, last commit,
 
 - [Hypothesis Generation](https://github.com/K-Dense-AI/scientific-agent-skills/tree/HEAD/skills/hypothesis-generation) - Turns observations into testable research plans by writing rival explanations, discriminating predictions, and preregistration-ready analyses with bundled standard-library scripts that need no network or credentials.
 
+- [Nextpaper](https://github.com/rgbeast/nextpaper/tree/HEAD/nextpaper) - Identifies open theoretical or computational research questions from papers or a field, then checks novelty and scientific significance in separate reviews.
+
 - [Scientific Brainstorming](https://github.com/K-Dense-AI/scientific-agent-skills/tree/HEAD/skills/scientific-brainstorming) - Separates ideation from evidence assessment and validation, using independent generation, explicit assumptions, adversarial review, and decision logs while treating every output as a proposal rather than a finding.
 
 ## Literature Review
