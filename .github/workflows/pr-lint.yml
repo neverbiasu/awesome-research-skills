@@ -2,6 +2,7 @@ name: pr-lint
 
 on:
   pull_request:
+    types: [opened, synchronize, reopened, edited]
     paths: [README.md]
 
 permissions:
@@ -13,3 +14,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/lint_readme.py
+
+  human-review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - run: python3 scripts/check_pr_body.py
+        env:
+          PR_BODY: ${{ github.event.pull_request.body }}

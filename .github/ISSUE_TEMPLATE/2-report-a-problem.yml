@@ -1,0 +1,10 @@
+name: Report a problem
+description: A dead link, a wrong description, or an entry that no longer works
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: Name the entry and say what you found.
+    validations:
+      required: true
