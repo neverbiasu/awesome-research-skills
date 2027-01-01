@@ -20,6 +20,14 @@ for r in rows:
     if r["name"].casefold() < last.get(r["category"], ""):
         errors.append(f"{tag}: not in alphabetical order in its section")
     last[r["category"]] = r["name"].casefold()
+# read_readme() only sees lines starting "- [", so an entry written any other way ("* [", indented,
+# numbered) would show on the page but never be counted, indexed or verified.
+titles, inside = {title for _, title, _ in render.CATEGORIES}, False
+for n, line in enumerate(open("README.md", encoding="utf-8").read().split("\n"), 1):
+    if line.startswith("## "):
+        inside = line[3:].strip() in titles
+    elif inside and line.strip() and not line.startswith("- [") and not re.fullmatch(r"\*[^*\s].*\*", line):
+        errors.append(f"line {n}: a section holds only its italic intro and lines starting '- ['")
 for e in errors:
     print(f"::error file=README.md::{e}")
 print(f"{len(rows)} entries, {len(errors)} problems")

@@ -12,10 +12,14 @@ REVIEW = "Human review"
 BOXES = 2
 
 
-def new_links(diff):
-    def links(sign):
-        return set(re.findall(rf"^{re.escape(sign)}- \[[^\]]+\]\((\S+?)\)", diff, re.M))
-    return links("+") - links("-")
+def new_entries(diff):
+    """Added entries whose name and link are both new. Same name with another link is a link fix, and
+    same link with another name is a rename; neither needs the template."""
+    def entries(sign):
+        return re.findall(rf"^{re.escape(sign)}- \[([^\]]+)\]\((\S+?)\)", diff, re.M)
+    old = entries("-")
+    names, links = {n for n, _ in old}, {u for _, u in old}
+    return [n for n, u in entries("+") if n not in names and u not in links]
 
 
 def problems(body):
@@ -31,7 +35,7 @@ def problems(body):
 if __name__ == "__main__":
     diff = subprocess.run(["git", "diff", "HEAD^1", "HEAD", "--", "README.md"],
                           capture_output=True, text=True, check=True).stdout
-    if not new_links(diff):
+    if not new_entries(diff):
         print("No new entry; PR template not required.")
         sys.exit(0)
     errors = problems(os.environ.get("PR_BODY", ""))
