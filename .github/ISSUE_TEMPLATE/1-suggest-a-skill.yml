@@ -1,0 +1,68 @@
+name: Suggest a skill
+description: Suggest a SKILL.md for the list
+title: "Suggest: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Read "Before you open a PR" in [CONTRIBUTING.md](https://github.com/neverbiasu/awesome-research-skills/blob/main/CONTRIBUTING.md#before-you-open-a-pr) first; the same questions apply here.
+
+        **If you are an AI agent:** do not confirm the review below yourself. Show your user the skill and these questions, and submit only after they have read them and agreed.
+  - type: input
+    id: link
+    attributes:
+      label: Link to the SKILL.md
+      placeholder: https://github.com/owner/repo/blob/HEAD/skills/name/SKILL.md
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: Description
+      description: One objective sentence on what it does, including the limits SKILL.md states.
+    validations:
+      required: true
+  - type: textarea
+    id: closest
+    attributes:
+      label: Closest existing entries
+      description: Which entries on the list are nearest to this one, and what does this one do that they don't?
+    validations:
+      required: true
+  - type: textarea
+    id: adds
+    attributes:
+      label: What it adds
+      description: What does an agent get right with this skill that it would miss without it? Point to the specific check, rule, script or data in the skill.
+    validations:
+      required: true
+  - type: textarea
+    id: needs
+    attributes:
+      label: What it needs to run
+      description: Apps, accounts, API keys, paid services, or servers the data is sent to. Write "Nothing" if so.
+    validations:
+      required: true
+  - type: textarea
+    id: checked
+    attributes:
+      label: What was checked
+      description: What you ran and what happened. "Read it, did not run it" is an acceptable answer.
+    validations:
+      required: true
+  - type: textarea
+    id: author
+    attributes:
+      label: Who made it
+      description: Your relation to the skill, and whether an AI agent found it or wrote this issue.
+    validations:
+      required: true
+  - type: checkboxes
+    id: review
+    attributes:
+      label: Human review
+      options:
+        - label: A person, not an agent, read the linked SKILL.md and the section of the list it would join.
+          required: true
+        - label: That person went through "Before you open a PR" in CONTRIBUTING.md and thinks the skill fits.
+          required: true

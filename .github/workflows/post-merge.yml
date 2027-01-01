@@ -19,32 +19,39 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main # the latest main, not the commit that queued this run
 
-      - name: Sync index and counts
-        run: python3 scripts/render.py --fix-numbers
-
-      - name: Translate new entries
-        id: translate
-        continue-on-error: true
+      # Another merge can land while this runs. A rejected push starts over from the new main instead
+      # of rebasing: every file written here is generated, so regenerating is the only correct merge.
+      - name: Sync counts, index and translations
+        id: sync
         env:
           TRANSLATE_API_KEY: ${{ secrets.AGNES_API_KEY }}
           TRANSLATE_BASE_URL: https://apihub.agnes-ai.com/v1
           TRANSLATE_MODEL: agnes-3.0-flash
-        run: python3 scripts/translate.py
-
-      - name: Regenerate translated READMEs
-        run: python3 scripts/render.py --fix-numbers
-
-      - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md README.zh-CN.md README.ja.md README.ko.md index.json index.csv data/i18n
-          git diff --cached --quiet || { git commit -m "chore: sync counts, index and translations after merge"; git push; }
+          for attempt in 1 2 3; do
+            python3 scripts/render.py --fix-numbers
+            if python3 scripts/translate.py; then translated=success; else translated=failure; fi
+            python3 scripts/render.py --fix-numbers
+            echo "translated=$translated" >> "$GITHUB_OUTPUT"
+            git add README.md README.zh-CN.md README.ja.md README.ko.md index.json index.csv data/i18n
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m "chore: sync counts, index and translations after merge"
+            if git push origin HEAD:main; then exit 0; fi
+            echo "main moved during attempt $attempt; starting over from the new main"
+            git fetch origin main
+            git reset --hard origin/main
+          done
+          echo "::error::main kept moving; re-run this workflow"
+          exit 1
 
       - name: Record local verification and translation status
         env:
-          TRANSLATE_OUTCOME: ${{ steps.translate.outcome }}
+          TRANSLATE_OUTCOME: ${{ steps.sync.outputs.translated }}
         run: |
           python3 - >> "$GITHUB_STEP_SUMMARY" <<'PY'
           import json, os
