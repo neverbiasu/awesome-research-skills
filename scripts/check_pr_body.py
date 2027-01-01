@@ -24,7 +24,9 @@ def new_entries(diff):
 
 def problems(body):
     body = re.sub(r"<!--.*?-->", "", body.replace("\r\n", "\n"), flags=re.S)
-    parts = re.split(r"^#{1,6}[ \t]+(.+?)[ \t]*$", body, flags=re.M)
+    # Split on the template's own headings only: an answer may hold subheadings or "# comments" in code.
+    titles = "|".join(map(re.escape, [*SECTIONS, REVIEW]))
+    parts = re.split(rf"^#{{1,6}}[ \t]+({titles})[ \t]*$", body, flags=re.M | re.I)
     found = {h.casefold(): text.strip() for h, text in zip(parts[1::2], parts[2::2])}
     out = [f'"{s}" is missing or empty' for s in SECTIONS if not found.get(s.casefold())]
     if len(re.findall(r"^\s*[-*] \[[xX]\]", found.get(REVIEW.casefold(), ""), re.M)) < BOXES:
