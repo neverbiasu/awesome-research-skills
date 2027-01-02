@@ -72,6 +72,7 @@
  "nature-paper-card": "Structures a deep reading of one scientific paper into a fixed 16-section, evidence-grounded research card.",
  "nature-paper-figure-planner": "Plans and audits manuscript figure organization, enforcing one claim per figure, assigning panel roles, and deciding main-versus-supplement placement before legends or results text are written.",
  "nature-paper-submission-audit": "Runs a late-stage manuscript preflight audit that cross-checks claims, figures, legends, methods, and supplement against venue expectations before submission or resubmission.",
+ "nextpaper": "Identifies open theoretical or computational research questions from papers or a field, then checks novelty and scientific significance in separate reviews.",
  "nma-research": "Runs a network meta-analysis from PICO to manuscript skeleton — search execution, dual-model screening, extraction, risk-of-bias, frequentist and Bayesian synthesis in R, GRADE rating, and PRISMA-NMA reporting — with five mandatory human decision gates and an audit log.",
  "opentikz": "Finds, edits, and verifies TikZ figures from a library of copyable icons and editable templates for neural network architectures, encoder-decoder diagrams, training pipelines, and system block diagrams.",
  "orchestra-creative-thinking": "Applies cognitive-science creativity techniques — combinatorial creativity, analogical reasoning, and constraint manipulation — to generating research directions.",
