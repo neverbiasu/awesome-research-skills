@@ -150,7 +150,7 @@
 
 *실험을 수행하고, 무슨 일이 있었는지 기록하며, 다른 사람이 결과를 재현할 수 있게 합니다.*
 
-- [AION Forecast Audit](https://github.com/ztxtech/aion/tree/HEAD/skills/ztxtech-aion-forecast-audit) - 두 포캐스트 백테스트가 동일한 기원과 표적을 동일한 기준으로 점수화했는지 점검하고, 하나의 평가자를 사용해 공유 행에 대한 오차를 재계산하며, 지평선별 커버리지를 보고합니다.
+- [AION Forecast Audit](https://github.com/ztxtech/aion/tree/HEAD/skills/ztxtech-aion-forecast-audit) - 두 예측 백테스트가 동일한 예측 기점과 목표값을 채점했는지 점검하고, 하나의 평가 코드로 공통 행의 오차를 재계산하며, 예측 시점별 커버리지를 보고합니다.
 
 - [Benchmark Research Skill](https://github.com/eternalwavee/benchmark-research-skill) - 특정 연구 방향의 논문을 조사하여 널리 쓰이는 벤치마크, 데이터셋, 지표, 평가 프로토콜을 추출합니다. 논문 한 편에서 추출하는 것도 가능합니다.
 
