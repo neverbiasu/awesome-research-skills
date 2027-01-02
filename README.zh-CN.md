@@ -150,7 +150,7 @@
 
 *运行实验、记录过程，并让别人能复现结果。*
 
-- [AION Forecast Audit](https://github.com/ztxtech/aion/tree/HEAD/skills/ztxtech-aion-forecast-audit) - 检查两次预测回测的评分是否覆盖相同的预测起点和目标值，用同一套评估程序在共有样本上重算误差，并按预测步长报告覆盖率。
+- [AION Forecast Audit](https://github.com/ztxtech/aion/tree/HEAD/skills/ztxtech-aion-forecast-audit) - 检查两次预测回测是否评分了相同的来源和目标，使用同一评估器在共享行上重新计算误差，并按预测周期报告覆盖率。
 
 - [Benchmark Research Skill](https://github.com/eternalwavee/benchmark-research-skill) - 调研某一研究方向的论文，提取常用的基准、数据集、指标和评测协议；也可从单篇论文中提取。
 
@@ -158,7 +158,7 @@
 
 - [CCF Experiment Designer](https://github.com/mikubaka88/CCFA-Skills/tree/HEAD/ccf-experiment-designer) - 为 CCF 会议或期刊论文设计证据包，涵盖数据集、基线、指标和消融实验。
 
-- [Claim Audit](https://github.com/DeepNeuron/open-recursion/tree/HEAD/skills/claim-audit) - 对照试验次数和缺失结果核查论文或报告中的基准提升，并指明哪些证据才能支持“独立复现”的说法。
+- [Claim Audit](https://github.com/DeepNeuron/open-recursion/tree/HEAD/skills/claim-audit) - 将报告的基准增益与实际试验数量和缺失结果进行核对，并确定支持独立重复声明的证据。
 
 - [Data Leakage Audit](https://github.com/isshikiayane/research-workflow-skills/tree/HEAD/data-leakage-audit) - 审计机器学习流程中的训练-测试污染、时间与空间泄漏、目标与代理变量泄漏、预处理泄漏和评测污染，并按严重程度对每项发现分级。
 
